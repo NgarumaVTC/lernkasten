@@ -55,7 +55,8 @@ Ränder einhält.
 | `lernkasten_anleitung.pdf` | Anleitung für die Schülerinnen (siehe unten) |
 | `lernkasten.FCStd` / `.step` | Zusammenbau, Parameter-Tabelle |
 | `dxf/<teil>.dxf` | Einzelteile (Layer `AUSSEN` schneiden, `INFO` = Wellenpfeil) |
-| `zuschnitt.pdf` / `.dxf` | Teileliste, Satzskizze, Papierwinkel, Bedarf für die Serie |
+| `zuschnitt.pdf` | Teileliste, Streifenplan für einen Kasten mit Ablängtabelle (Arbeitsschritte statt Fläche optimiert), Papierwinkel, Bedarf für die Serie |
+| `zuschnitt.dxf` | Teile eines Kastens flächensparend verschachtelt |
 | `bogen.pdf` / `.dxf` | Nest auf einem Wellpappbogen (`BOARD`, Wellen parallel zur zweiten Seite) |
 | `montage.pdf` | Anleitung Englisch / Kiswahili / Deutsch mit Zuschnittliste |
 | `schneidlade/bauplan.pdf` | Bauplan der Schneidlade, Schneidplan je Bogen (siehe unten) |

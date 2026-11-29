@@ -23,7 +23,7 @@ Erzeugt in ./build/:
   lernkasten.FCStd   Zusammenbau + Parameter
   lernkasten.step    Zusammenbau
   dxf/<teil>.dxf     Einzelteile (Layer AUSSEN, Wellenpfeil auf INFO)
-  zuschnitt.pdf      Teileliste, Skizzen eines Satzes, Papierstreifen, Bedarf
+  zuschnitt.pdf      Teileliste, Streifenplan eines Satzes, Papierstreifen, Bedarf
   bogen.dxf/.pdf     Nest auf einem Wellpappbogen
   montage.pdf        Montageanleitung Englisch / Kiswahili / Deutsch
 """
@@ -57,6 +57,7 @@ PAPER_SHEET = (210.0, 297.0)   # Kopierpapier A4, 80 g/m²
 # Serie
 BOARD = (1200.0, 800.0)      # Wellpappbogen; Wellen laufen parallel zur 2. Zahl
 BOARD_MARGIN = 10.0          # Randabstand
+TRIM = 5.0                   # Randschnitt am Bogen je Kante (Streifenplan)
 GAP = 2.0                    # Teileabstand im Nest
 N_BOXES = 120
 SCRAP = 0.05                 # Ausschuss-Zuschlag
@@ -591,12 +592,75 @@ def nest_svg(faces, area_w, area_h, x0, y0, scale, outline):
     return b
 
 
-def zuschnitt(prof, set_faces, set_w, set_h, strips, board_info):
-    """Seite A4 quer: Teileliste + Skizze eines Satzes + Papierwinkel + Bedarf."""
+def _ffd(items, cap):
+    """First-Fit-Decreasing, items [(länge, key)] → Streifen [[(länge, key)]]."""
+    bins = []
+    for it in sorted(items, key=lambda t: (-t[0], t[1])):
+        for b in bins:
+            if sum(x for x, _ in b) + it[0] <= cap + 1e-6:
+                b.append(it)
+                break
+        else:
+            if it[0] > cap + 1e-6:
+                raise RuntimeError("Teil %s (%.0f mm) passt in keinen Streifen" % (it[1], it[0]))
+            bins.append([it])
+    return bins
+
+
+def set_strips(prof):
+    """Streifenplan für einen Kasten, auf Arbeitsschritte statt auf Fläche optimiert.
+
+    Erst der Bodenstreifen (Breite WB quer zur Welle) längs der Welle über die ganze
+    Bogenseite BOARD[1], dann aus dem Rest die Wandstreifen quer zur Welle. Teile einer
+    Sorte (A, E, S, L) bleiben in einem Streifen; Streifen gleicher Breite werden
+    zusammengelegt, wenn sie hintereinander passen.
+    Rückgabe [(breite, länge_max, längs_welle, [(länge, key)])], Teile absteigend."""
+    U, Vv = BOARD[0] - 2 * TRIM, BOARD[1] - 2 * TRIM
+    bottoms, walls, wb = [], {}, None
+    for k, (face, cnt, *_r) in prof.items():
+        bb = face.BoundBox
+        if k == "U" or k.startswith("B"):
+            bottoms += [(bb.YLength, k)] * cnt
+            wb = bb.XLength
+        else:
+            walls.setdefault(round(bb.YLength, 2), {}).setdefault(k[0], []).extend(
+                [(bb.XLength, k)] * cnt)
+    out = [(wb, Vv, True, b) for b in _ffd(bottoms, Vv)]
+    ru = U - (len(out) * wb)
+    for w in sorted(walls, reverse=True):
+        bins = []
+        for fam in walls[w]:
+            bins += _ffd(walls[w][fam], ru)
+        bins.sort(key=lambda b: -sum(x for x, _ in b))
+        merged = []
+        for b in bins:
+            for m in merged:
+                if sum(x for x, _ in m) + sum(x for x, _ in b) <= ru + 1e-6:
+                    m.extend(b)
+                    break
+            else:
+                merged.append(list(b))
+        out += [(w, ru, False, sorted(m, key=lambda t: (-t[0], t[1]))) for m in merged]
+    # alle Teile genau einmal
+    got = {}
+    for *_r, st in out:
+        for _, k in st:
+            got[k] = got.get(k, 0) + 1
+    assert got == {k: v[1] for k, v in prof.items()}, got
+    return out
+
+
+def mm(v):
+    return ("%.1f" % v).rstrip("0").rstrip(".")
+
+
+def zuschnitt(prof, plan, strips, board_info):
+    """Seite A4 quer: Teileliste, Papierwinkel, Bedarf; rechts der Streifenplan eines
+    Satzes mit den Arbeitsschritten (Anschlagmaße von groß nach klein)."""
     Wp, Hp = 297.0, 210.0
     b = text(12, 16, "Lernkasten A7 aus Wellpappe – Zuschnitt", 6.5, style="b")
     b += text(12, 23, "Außenmaß %.0f × %.0f × %.0f mm · Kartonstärke t = %.2f mm · "
-              "senkrechte Striche = Wellenrichtung" % (L, W, H, T), 3.6, style="i")
+              "Striche = Wellenrichtung" % (L, W, H, T), 3.6, style="i")
     # Tabelle links
     y = 34
     cols = (12, 22, 70, 84, 104)
@@ -650,16 +714,92 @@ def zuschnitt(prof, set_faces, set_w, set_h, strips, board_info):
         y += 4.4
     if y > Hp - 8:
         log("  WARNUNG: Zuschnittblatt läuft über (y = %.0f)" % y)
-    # Skizze rechts
-    x0, y0, ww, hh = 136, 30, Wp - 136 - 10, Hp - 30 - 14
-    sc = min(ww / set_w, hh / set_h)
-    b += nest_svg(set_faces, set_w, set_h, x0, y0, sc, False)
-    b += text(x0, y0 + set_h * sc + 6, "Ein Satz, Maßstab 1 : %.1f" % (1 / sc), 3.2, style="i",
-              fill="#555")
+    b += zuschnitt_plan(plan, 138, 34, Wp - 138 - 10, Hp - 8)
     p = os.path.join(OUT, "zuschnitt.svg")
     with open(p, "w", encoding="utf-8") as fh:
         fh.write(svg_doc(Wp, Hp, b))
     svgs_to_pdf([p], os.path.join(OUT, "zuschnitt.pdf"))
+
+
+def zuschnitt_plan(plan, x0, y0, ww, y_max):
+    """Rechte Blatthälfte: Streifen im Maßstab, darunter Ablängtabelle."""
+    b = text(x0, y0, "1  Streifen schneiden", 3.8, style="b")
+    y = y0 + 5.2
+    for ln in wrap("Vom Bogen %s × %s (Wellen parallel zur Seite %s) zuerst %s mm Rand abschneiden, "
+                   "dann den Bodenstreifen längs der Welle, dann aus dem Rest die Wandstreifen quer "
+                   "zur Welle. Jeder Schnitt geht ganz durch." % (mm(BOARD[0]), mm(BOARD[1]),
+                                                                  mm(BOARD[1]), mm(TRIM)), 78):
+        b += text(x0, y, ln, 3.1)
+        y += 4.0
+    y += 1.5
+    sc = ww / max(cap for _, cap, _, _ in plan)
+    fs = 2.3
+    for i, (w, cap, along, st) in enumerate(plan):
+        used = sum(x for x, _ in st)
+        b += text_runs(x0, y, [("Streifen %d" % (i + 1), "b", ACCENT),
+                               ("  Anschlag %s · %s × %s mm %s · genutzt %s mm"
+                                % (mm(w), mm(w), mm(cap), "längs der Welle" if along
+                                   else "quer zur Welle", mm(used)), "", "#1a1a1a")], 3.0)
+        y += 1.4
+        h = w * sc
+        # Streifen als Ganzes (Rest hell), Teile darauf
+        b += ('<rect x="%.2f" y="%.2f" width="%.2f" height="%.2f" fill="#f5f0e6" stroke="#888" '
+              'stroke-width="0.2" stroke-dasharray="1,0.7"/>\n' % (x0, y, cap * sc, h))
+        xx = x0
+        for ln, k in st:
+            pw = ln * sc
+            if along:      # Wellen längs des Streifens → waagrechte Striche
+                b += rect_svg(xx, y, pw, h, flutes=False, sw=0.25)
+                d = "".join("M%.2f,%.2f H%.2f " % (xx, y + j * 1.2, xx + pw)
+                            for j in range(1, int(h / 1.2)))
+                b += '<path d="%s" stroke="#a9834f" stroke-width="0.12" fill="none"/>\n' % d
+            else:
+                b += rect_svg(xx, y, pw, h, sw=0.25, pitch=1.2)
+            tw = fs * 0.62 * len(k) + 0.8
+            b += ('<rect x="%.2f" y="%.2f" width="%.2f" height="%.2f" rx="0.4" fill="#ffffff" '
+                  'fill-opacity="0.85"/>\n' % (xx + pw / 2 - tw / 2, y + h / 2 - fs * 0.55, tw,
+                                                 fs * 1.0))
+            b += text(xx + pw / 2, y + h / 2 + fs * 0.33, k, fs, "middle", "b", ACCENT)
+            xx += pw
+        y += h + 5.5
+    b += text(x0, y - 2.5, "Maßstab 1 : %.1f · gestrichelt = Rest, Abfall oder für den nächsten "
+              "Kasten" % (1 / sc), 2.8, style="i", fill="#555")
+    y += 5
+    # Ablängen: ein Anschlagmaß nach dem anderen, von groß nach klein
+    b += text(x0, y, "2  Ablängen", 3.8, style="b")
+    y += 5.2
+    for ln in wrap("Anschlag einstellen, alle Teile dieser Länge schneiden, dann das nächste "
+                   "kleinere Maß. Immer vom Streifenende abschneiden. Teile gleich beschriften.",
+                   78):
+        b += text(x0, y, ln, 3.1)
+        y += 4.0
+    y += 1.5
+    cw0 = 20.0
+    cw = (ww - cw0) / len(plan)
+    b += text(x0, y, "Anschlag", 2.9, style="b")
+    for i, (w, *_r) in enumerate(plan):
+        b += text(x0 + cw0 + i * cw, y, "Streifen %d (%s)" % (i + 1, mm(w)), 2.9, style="b")
+    y += 1.4
+    b += '<path d="M%.1f,%.1f H%.1f" stroke="#888" stroke-width="0.2"/>\n' % (x0, y, x0 + ww)
+    y += 3.8
+    lengths = sorted({round(x, 2) for *_r, st in plan for x, _ in st}, reverse=True)
+    for ln in lengths:
+        b += text(x0 + 12, y, mm(ln), 3.1, "end", "b")
+        for i, (*_r, st) in enumerate(plan):
+            ks = [k for x, k in st if round(x, 2) == ln]
+            if ks:
+                cell = "  ".join(("%d × %s" % (ks.count(k), k)) if ks.count(k) > 1 else k
+                                 for k in sorted(set(ks)))
+                b += text(x0 + cw0 + i * cw, y, cell, 3.1, fill=ACCENT)
+        y += 4.3
+    b += '<path d="M%.1f,%.1f H%.1f" stroke="#888" stroke-width="0.2"/>\n' % (x0, y - 3, x0 + ww)
+    n_set = len(lengths) + len({w for w, *_r in plan})
+    n_cut = len(plan) + sum(len(st) for *_r, st in plan)
+    b += text(x0, y + 1, "%d Streifen, %d Anschlagmaße, %d Schnitte (ohne Rand). Reststücke sind "
+              "Abfall." % (len(plan), n_set, n_cut), 2.9, style="i")
+    if y + 1 > y_max:
+        log("  WARNUNG: Streifenplan läuft über (y = %.0f)" % (y + 1))
+    return b
 
 
 def bogen_svg(faces, n, boards):
@@ -1154,7 +1294,6 @@ def main():
         raise RuntimeError("Satz passt nicht auf %g × %g" % (sw_, sh_))
     set_faces = placed_faces(prof, lay1, 0, 0)
     check_nest(set_faces, 0, 0, sw_, sh_, "Satz")
-    bb = Part.makeCompound([f for _, f in set_faces]).BoundBox
     write_dxf_faces(os.path.join(OUT, "zuschnitt.dxf"), set_faces)
     board_info = [
         "Wellpappe: %d Bögen %.0f × %.0f mm (%d Kästen je Bogen, Ausnutzung %.0f %%)"
@@ -1163,7 +1302,11 @@ def main():
         "Weißleim (Holzleim): Klebefläche ca. %.2f m² je Kasten, %.0f m² gesamt"
         % (glue / 1e6, need * glue / 1e6),
     ]
-    zuschnitt(prof, set_faces, bb.XMax, bb.YMax, strips, board_info)
+    plan = set_strips(prof)
+    for w, cap, along, st in plan:
+        log("  Streifen %s (%s, %s): %s" % (mm(w), "längs" if along else "quer", mm(cap),
+                                            " ".join("%s %s" % (k, mm(x)) for x, k in st)))
+    zuschnitt(prof, plan, strips, board_info)
 
     log("— Montageanleitung —")
     montage(prof, asm, strips)

@@ -50,7 +50,7 @@ DE_INK, INK_T, ACCENT = lk.DE_INK, lk.INK_T, lk.ACCENT
 # ═════════════════════════════════════════════════════════════════════
 
 T = lk.T                    # Kartonstärke
-TRIM = 5.0                  # Randschnitt am Wellpappbogen je Kante
+TRIM = lk.TRIM              # Randschnitt am Wellpappbogen je Kante
 
 CUT_MAX = 1220.0            # längster Schnitt (≥ längste Bogenseite)
 BASE_T = 18.0               # Grundplatte Sperrholz
