@@ -14,81 +14,66 @@
 <path d="M51.947,78.515 L64.567,94.347 L158.053,70.598 L145.433,54.765 L51.947,78.515 Z " fill="#c7a271" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
 <path d="M64.567,95.215 L158.053,71.466 L158.053,70.598 L64.567,94.347 L64.567,95.215 Z " fill="#a5865e" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
 <path d="M64.567,95.215 L64.567,94.347 L51.947,78.515 L51.947,79.382 L64.567,95.215 Z " fill="#967a55" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
-<path d="M111.154,62.606 L123.775,78.438 L158.053,69.730 L145.433,53.898 L111.154,62.606 Z " fill="#b68853" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
-<path d="M123.775,79.306 L123.775,78.438 L111.154,62.606 L111.154,63.473 L123.775,79.306 Z " fill="#89673f" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
-<path d="M123.775,79.306 L158.053,70.598 L158.053,69.730 L123.775,78.438 L123.775,79.306 Z " fill="#977145" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
-<path d="M111.586,63.147 L145.864,54.439 L145.864,45.326 L111.586,54.034 L111.586,63.147 Z " fill="#977145" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
-<path d="M111.154,53.493 L111.586,54.034 L145.864,45.326 L145.433,44.785 L111.154,53.493 Z " fill="#b68853" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
-<path d="M111.586,63.147 L111.586,54.034 L111.154,53.493 L111.154,62.606 L111.586,63.147 Z " fill="#89673f" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
-<path d="M156.663,69.433 L156.663,60.320 L144.905,45.570 L144.905,54.682 L156.663,69.433 Z " fill="#765430" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
-<path d="M144.905,45.570 L156.663,60.320 L157.622,60.076 L145.864,45.326 L144.905,45.570 Z " fill="#9c6f40" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
-<path d="M156.663,69.433 L157.622,69.189 L157.622,60.076 L156.663,60.320 L156.663,69.433 Z " fill="#815c35" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
-<path d="M123.344,77.897 L123.344,68.784 L111.586,54.034 L111.586,63.147 L123.344,77.897 Z " fill="#765430" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
-<path d="M111.586,54.034 L123.344,68.784 L124.302,68.541 L112.545,53.791 L111.586,54.034 Z " fill="#9c6f40" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
-<path d="M123.344,77.897 L124.302,77.653 L124.302,68.541 L123.344,68.784 L123.344,77.897 Z " fill="#815c35" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
-<path d="M123.775,78.438 L158.053,69.730 L158.053,60.618 L123.775,69.326 L123.775,78.438 Z " fill="#977145" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
-<path d="M123.344,68.784 L123.775,69.326 L158.053,60.618 L157.622,60.076 L123.344,68.784 Z " fill="#b68853" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
-<path d="M123.775,78.438 L123.775,69.326 L123.344,68.784 L123.344,77.897 L123.775,78.438 Z " fill="#89673f" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
-<path d="M87.663,68.573 L100.284,84.406 L123.775,78.438 L111.154,62.606 L87.663,68.573 Z " fill="#b68853" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
-<path d="M100.284,85.274 L100.284,84.406 L87.663,68.573 L87.663,69.441 L100.284,85.274 Z " fill="#89673f" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
-<path d="M100.284,85.274 L123.775,79.306 L123.775,78.655 L123.775,78.438 L100.284,84.406 L100.284,85.274 Z " fill="#977145" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
-<path d="M88.095,69.115 L111.586,63.147 L111.586,56.312 L111.586,54.034 L88.095,60.002 L88.095,69.115 Z " fill="#977145" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
-<path d="M87.663,59.461 L88.095,60.002 L111.586,54.034 L111.154,53.493 L87.663,59.461 Z " fill="#b68853" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
-<path d="M88.095,69.115 L88.095,60.002 L87.663,59.461 L87.663,68.573 L88.095,69.115 Z " fill="#89673f" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
-<path d="M122.385,78.141 L122.385,69.028 L110.627,54.278 L110.627,63.390 L122.385,78.141 Z " fill="#765430" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
-<path d="M110.627,54.278 L122.385,69.028 L123.344,68.784 L111.586,54.034 L110.627,54.278 Z " fill="#9c6f40" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
-<path d="M122.385,78.141 L123.344,77.897 L123.344,68.784 L122.385,69.028 L122.385,78.141 Z " fill="#815c35" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
-<path d="M99.852,83.865 L99.852,74.752 L88.095,60.002 L88.095,69.115 L99.852,83.865 Z " fill="#765430" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
-<path d="M88.095,60.002 L99.852,74.752 L100.811,74.509 L89.053,59.758 L88.095,60.002 Z " fill="#9c6f40" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
-<path d="M99.852,83.865 L100.811,83.621 L100.811,74.509 L99.852,74.752 L99.852,83.865 Z " fill="#815c35" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
-<path d="M100.284,84.406 L123.775,78.438 L123.775,71.604 L123.775,69.326 L100.284,75.293 L100.284,84.406 Z " fill="#977145" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
-<path d="M99.852,74.752 L100.284,75.293 L123.775,69.326 L123.344,68.784 L99.852,74.752 Z " fill="#b68853" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
-<path d="M100.284,84.406 L100.284,75.293 L99.852,74.752 L99.852,83.865 L100.284,84.406 Z " fill="#89673f" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
-<path d="M71.363,72.714 L83.984,88.547 L100.284,84.406 L87.663,68.573 L71.363,72.714 Z " fill="#b68853" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
-<path d="M83.984,89.415 L83.984,88.547 L71.363,72.714 L71.363,73.582 L83.984,89.415 Z " fill="#89673f" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
-<path d="M83.984,89.415 L100.284,85.274 L100.284,84.406 L83.984,88.547 L83.984,89.415 Z " fill="#977145" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
-<path d="M71.795,73.255 L88.095,69.115 L88.095,60.002 L71.795,64.143 L71.795,73.255 Z " fill="#977145" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
-<path d="M71.795,73.255 L71.795,64.143 L71.363,63.601 L71.363,72.714 L71.795,73.255 Z " fill="#89673f" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
-<path d="M71.363,63.601 L71.795,64.143 L88.095,60.002 L87.663,59.461 L71.363,63.601 Z " fill="#b68853" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
-<path d="M98.893,84.108 L98.893,74.996 L87.136,60.245 L87.136,69.358 L98.893,84.108 Z " fill="#765430" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
-<path d="M87.136,60.245 L98.893,74.996 L99.852,74.752 L88.095,60.002 L87.136,60.245 Z " fill="#9c6f40" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
-<path d="M98.893,84.108 L99.852,83.865 L99.852,74.752 L98.893,74.996 L98.893,84.108 Z " fill="#815c35" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
-<path d="M83.552,88.006 L83.552,78.893 L71.795,64.143 L71.795,73.255 L83.552,88.006 Z " fill="#765430" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
-<path d="M71.795,64.143 L83.552,78.893 L84.511,78.649 L72.753,63.899 L71.795,64.143 Z " fill="#9c6f40" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
-<path d="M83.552,88.006 L84.511,87.762 L84.511,78.649 L83.552,78.893 L83.552,88.006 Z " fill="#815c35" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
-<path d="M83.984,88.547 L100.284,84.406 L100.284,75.293 L83.984,79.434 L83.984,88.547 Z " fill="#977145" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
-<path d="M83.984,88.547 L83.984,79.434 L83.552,78.893 L83.552,88.006 L83.984,88.547 Z " fill="#89673f" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
-<path d="M83.552,78.893 L83.984,79.434 L100.284,75.293 L99.852,74.752 L83.552,78.893 Z " fill="#b68853" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
-<path d="M59.857,75.637 L72.478,91.470 L83.984,88.547 L71.363,72.714 L59.857,75.637 Z " fill="#b68853" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
-<path d="M72.478,92.338 L72.478,91.470 L59.857,75.637 L59.857,76.505 L72.478,92.338 Z " fill="#89673f" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
-<path d="M72.478,92.338 L83.984,89.415 L83.984,88.547 L72.478,91.470 L72.478,92.338 Z " fill="#977145" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
-<path d="M60.289,76.178 L71.795,73.255 L71.795,64.143 L60.289,67.066 L60.289,76.178 Z " fill="#977145" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
-<path d="M60.289,76.178 L60.289,67.066 L59.857,66.524 L59.857,75.637 L60.289,76.178 Z " fill="#89673f" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
-<path d="M59.857,66.524 L60.289,67.066 L71.795,64.143 L71.363,63.601 L59.857,66.524 Z " fill="#b68853" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
-<path d="M82.593,88.249 L82.593,79.137 L70.836,64.386 L70.836,73.499 L82.593,88.249 Z " fill="#765430" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
-<path d="M70.836,64.386 L82.593,79.137 L83.552,78.893 L71.795,64.143 L70.836,64.386 Z " fill="#9c6f40" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
-<path d="M82.593,88.249 L83.552,88.006 L83.552,78.893 L82.593,79.137 L82.593,88.249 Z " fill="#815c35" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
-<path d="M72.046,90.929 L72.046,81.816 L60.289,67.066 L60.289,76.178 L72.046,90.929 Z " fill="#765430" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
-<path d="M60.289,67.066 L72.046,81.816 L73.005,81.572 L61.247,66.822 L60.289,67.066 Z " fill="#9c6f40" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
-<path d="M72.046,90.929 L73.005,90.685 L73.005,81.572 L72.046,81.816 L72.046,90.929 Z " fill="#815c35" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
-<path d="M72.478,91.470 L83.984,88.547 L83.984,79.434 L72.478,82.357 L72.478,91.470 Z " fill="#977145" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
-<path d="M72.478,91.470 L72.478,82.357 L72.046,81.816 L72.046,90.929 L72.478,91.470 Z " fill="#89673f" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
-<path d="M72.046,81.816 L72.478,82.357 L83.984,79.434 L83.552,78.893 L72.046,81.816 Z " fill="#b68853" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
-<path d="M51.947,77.647 L64.567,93.479 L72.478,91.470 L59.857,75.637 L51.947,77.647 Z " fill="#b68853" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
-<path d="M64.567,94.347 L64.567,93.479 L51.947,77.647 L51.947,78.515 L64.567,94.347 Z " fill="#89673f" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
-<path d="M64.567,94.347 L72.478,92.338 L72.478,91.470 L64.567,93.479 L64.567,94.347 Z " fill="#977145" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
-<path d="M52.378,78.188 L60.289,76.178 L60.289,67.066 L52.378,69.075 L52.378,78.188 Z " fill="#977145" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
-<path d="M52.378,78.188 L52.378,69.075 L51.947,68.534 L51.947,77.647 L52.378,78.188 Z " fill="#89673f" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
-<path d="M51.947,68.534 L52.378,69.075 L60.289,67.066 L59.857,66.524 L51.947,68.534 Z " fill="#b68853" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
-<path d="M71.087,91.172 L71.087,82.060 L59.330,67.309 L59.330,76.422 L71.087,91.172 Z " fill="#765430" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
-<path d="M59.330,67.309 L71.087,82.060 L72.046,81.816 L60.289,67.066 L59.330,67.309 Z " fill="#9c6f40" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
-<path d="M71.087,91.172 L72.046,90.929 L72.046,81.816 L71.087,82.060 L71.087,91.172 Z " fill="#815c35" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
-<path d="M64.136,92.938 L64.136,83.825 L52.378,69.075 L52.378,78.188 L64.136,92.938 Z " fill="#765430" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
-<path d="M52.378,69.075 L64.136,83.825 L65.095,83.582 L53.337,68.832 L52.378,69.075 Z " fill="#9c6f40" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
-<path d="M64.136,92.938 L65.095,92.695 L65.095,83.582 L64.136,83.825 L64.136,92.938 Z " fill="#815c35" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
-<path d="M64.567,93.479 L72.478,91.470 L72.478,82.357 L64.567,84.367 L64.567,93.479 Z " fill="#977145" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
-<path d="M64.567,93.479 L64.567,84.367 L64.136,83.825 L64.136,92.938 L64.567,93.479 Z " fill="#89673f" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
-<path d="M64.136,83.825 L64.567,84.367 L72.478,82.357 L72.046,81.816 L64.136,83.825 Z " fill="#b68853" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M157.094,70.842 L157.094,60.861 L144.474,45.028 L144.474,55.009 L157.094,70.842 Z " fill="#765430" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M144.474,45.028 L157.094,60.861 L158.053,60.618 L145.433,44.785 L144.474,45.028 Z " fill="#9c6f40" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M157.094,70.842 L158.053,70.598 L158.053,60.618 L157.094,60.861 L157.094,70.842 Z " fill="#815c35" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M112.545,63.771 L144.905,55.550 L144.905,45.570 L112.545,53.791 L112.545,63.771 Z " fill="#977145" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M112.113,53.249 L112.545,53.791 L144.905,45.570 L144.474,45.028 L112.113,53.249 Z " fill="#b68853" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M112.545,63.771 L112.545,53.791 L112.113,53.249 L112.113,63.230 L112.545,63.771 Z " fill="#89673f" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M124.734,79.063 L157.094,70.842 L157.094,60.861 L124.734,69.082 L124.734,79.063 Z " fill="#977145" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M124.302,68.541 L124.734,69.082 L157.094,60.861 L156.663,60.320 L124.302,68.541 Z " fill="#b68853" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M124.734,79.063 L124.734,69.082 L124.302,68.541 L124.302,78.521 L124.734,79.063 Z " fill="#89673f" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M123.775,79.306 L123.775,69.326 L111.154,53.493 L111.154,63.473 L123.775,79.306 Z " fill="#765430" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M111.154,53.493 L123.775,69.326 L124.734,69.082 L112.113,53.249 L111.154,53.493 Z " fill="#9c6f40" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M123.775,79.306 L124.734,79.063 L124.734,69.082 L123.775,69.326 L123.775,79.306 Z " fill="#815c35" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M122.816,79.550 L122.816,69.569 L110.196,53.736 L110.196,63.717 L122.816,79.550 Z " fill="#765430" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M110.196,53.736 L122.816,69.569 L123.775,69.326 L111.154,53.493 L110.196,53.736 Z " fill="#9c6f40" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M122.816,79.550 L123.775,79.306 L123.775,69.326 L122.816,69.569 L122.816,79.550 Z " fill="#815c35" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M89.053,69.739 L110.627,64.258 L110.627,54.278 L89.053,59.758 L89.053,69.739 Z " fill="#977145" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M88.622,59.217 L89.053,59.758 L110.627,54.278 L110.196,53.736 L88.622,59.217 Z " fill="#b68853" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M89.053,69.739 L89.053,59.758 L88.622,59.217 L88.622,69.198 L89.053,69.739 Z " fill="#89673f" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M101.243,85.030 L122.816,79.550 L122.816,69.569 L101.243,75.050 L101.243,85.030 Z " fill="#977145" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M100.811,74.509 L101.243,75.050 L122.816,69.569 L122.385,69.028 L100.811,74.509 Z " fill="#b68853" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M101.243,85.030 L101.243,75.050 L100.811,74.509 L100.811,84.489 L101.243,85.030 Z " fill="#89673f" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M100.284,85.274 L100.284,75.293 L87.663,59.461 L87.663,69.441 L100.284,85.274 Z " fill="#765430" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M87.663,59.461 L100.284,75.293 L101.243,75.050 L88.622,59.217 L87.663,59.461 Z " fill="#9c6f40" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M100.284,85.274 L101.243,85.030 L101.243,75.050 L100.284,75.293 L100.284,85.274 Z " fill="#815c35" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M99.325,85.517 L99.325,75.537 L86.704,59.704 L86.704,69.685 L99.325,85.517 Z " fill="#765430" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M86.704,59.704 L99.325,75.537 L100.284,75.293 L87.663,59.461 L86.704,59.704 Z " fill="#9c6f40" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M99.325,85.517 L100.284,85.274 L100.284,75.293 L99.325,75.537 L99.325,85.517 Z " fill="#815c35" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M72.753,73.880 L87.136,70.226 L87.136,60.245 L72.753,63.899 L72.753,73.880 Z " fill="#977145" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M72.753,73.880 L72.753,63.899 L72.322,63.358 L72.322,73.338 L72.753,73.880 Z " fill="#89673f" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M72.322,63.358 L72.753,63.899 L87.136,60.245 L86.704,59.704 L72.322,63.358 Z " fill="#b68853" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M84.942,89.171 L99.325,85.517 L99.325,75.537 L84.942,79.191 L84.942,89.171 Z " fill="#977145" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M84.942,89.171 L84.942,79.191 L84.511,78.649 L84.511,88.630 L84.942,89.171 Z " fill="#89673f" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M84.511,78.649 L84.942,79.191 L99.325,75.537 L98.893,74.996 L84.511,78.649 Z " fill="#b68853" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M83.984,89.415 L83.984,79.434 L71.363,63.601 L71.363,73.582 L83.984,89.415 Z " fill="#765430" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M71.363,63.601 L83.984,79.434 L84.942,79.191 L72.322,63.358 L71.363,63.601 Z " fill="#9c6f40" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M83.984,89.415 L84.942,89.171 L84.942,79.191 L83.984,79.434 L83.984,89.415 Z " fill="#815c35" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M83.025,89.658 L83.025,79.678 L70.404,63.845 L70.404,73.826 L83.025,89.658 Z " fill="#765430" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M70.404,63.845 L83.025,79.678 L83.984,79.434 L71.363,63.601 L70.404,63.845 Z " fill="#9c6f40" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M83.025,89.658 L83.984,89.415 L83.984,79.434 L83.025,79.678 L83.025,89.658 Z " fill="#815c35" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M61.247,76.803 L70.836,74.367 L70.836,64.386 L61.247,66.822 L61.247,76.803 Z " fill="#977145" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M61.247,76.803 L61.247,66.822 L60.816,66.281 L60.816,76.261 L61.247,76.803 Z " fill="#89673f" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M60.816,66.281 L61.247,66.822 L70.836,64.386 L70.404,63.845 L60.816,66.281 Z " fill="#b68853" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M73.437,92.094 L83.025,89.658 L83.025,79.678 L73.437,82.114 L73.437,92.094 Z " fill="#977145" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M73.437,92.094 L73.437,82.114 L73.005,81.572 L73.005,91.553 L73.437,92.094 Z " fill="#89673f" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M73.005,81.572 L73.437,82.114 L83.025,79.678 L82.593,79.137 L73.005,81.572 Z " fill="#b68853" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M72.478,92.338 L72.478,82.357 L59.857,66.524 L59.857,76.505 L72.478,92.338 Z " fill="#765430" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M59.857,66.524 L72.478,82.357 L73.437,82.114 L60.816,66.281 L59.857,66.524 Z " fill="#9c6f40" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M72.478,92.338 L73.437,92.094 L73.437,82.114 L72.478,82.357 L72.478,92.338 Z " fill="#815c35" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M71.519,92.581 L71.519,82.601 L58.898,66.768 L58.898,76.749 L71.519,92.581 Z " fill="#765430" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M58.898,66.768 L71.519,82.601 L72.478,82.357 L59.857,66.524 L58.898,66.768 Z " fill="#9c6f40" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M71.519,92.581 L72.478,92.338 L72.478,82.357 L71.519,82.601 L71.519,92.581 Z " fill="#815c35" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M53.337,78.812 L59.330,77.290 L59.330,67.309 L53.337,68.832 L53.337,78.812 Z " fill="#977145" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M53.337,78.812 L53.337,68.832 L52.906,68.290 L52.906,78.271 L53.337,78.812 Z " fill="#89673f" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M52.906,68.290 L53.337,68.832 L59.330,67.309 L58.898,66.768 L52.906,68.290 Z " fill="#b68853" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M65.526,94.104 L71.519,92.581 L71.519,82.601 L65.526,84.123 L65.526,94.104 Z " fill="#977145" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M65.526,94.104 L65.526,84.123 L65.095,83.582 L65.095,93.562 L65.526,94.104 Z " fill="#89673f" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M65.095,83.582 L65.526,84.123 L71.519,82.601 L71.087,82.060 L65.095,83.582 Z " fill="#b68853" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M64.567,94.347 L64.567,84.367 L51.947,68.534 L51.947,78.515 L64.567,94.347 Z " fill="#765430" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M51.947,68.534 L64.567,84.367 L65.526,84.123 L52.906,68.290 L51.947,68.534 Z " fill="#9c6f40" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
+<path d="M64.567,94.347 L65.526,94.104 L65.526,84.123 L64.567,84.367 L64.567,94.347 Z " fill="#815c35" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
 <path d="M63.608,95.459 L63.608,84.610 L50.988,68.778 L50.988,79.626 L63.608,95.459 Z " fill="#967a55" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
 <path d="M50.988,68.778 L63.608,84.610 L64.567,84.367 L51.947,68.534 L50.988,68.778 Z " fill="#c7a271" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
 <path d="M63.608,95.459 L64.567,95.215 L64.567,84.367 L63.608,84.610 L63.608,95.459 Z " fill="#a5865e" fill-rule="evenodd" stroke="#3b2a1a" stroke-width="0.18" stroke-linejoin="round"/>
@@ -134,103 +119,64 @@
 <text x="60.00" y="136.50" font-size="3.30" text-anchor="start" fill="#3d3d3d" font-style="italic">Ukuta wa mwisho wa ndani</text>
 <text x="105.00" y="136.50" font-size="3.30" text-anchor="start" fill="#6b4a2b">Stirnwand innen</text>
 <text x="146.00" y="136.50" font-size="3.30" text-anchor="end" fill="#1a1a1a">10</text>
-<text x="170.00" y="136.50" font-size="3.30" text-anchor="end" fill="#1a1a1a">109 mm</text>
-<text x="197.00" y="136.50" font-size="3.30" text-anchor="end" fill="#1a1a1a">42 mm</text>
+<text x="170.00" y="136.50" font-size="3.30" text-anchor="end" fill="#1a1a1a">117 mm</text>
+<text x="197.00" y="136.50" font-size="3.30" text-anchor="end" fill="#1a1a1a">46 mm</text>
 <text x="17.00" y="141.00" font-size="3.30" text-anchor="start" fill="#7a3e12" font-weight="bold">L1</text>
 <text x="26.00" y="141.00" font-size="3.30" text-anchor="start" fill="#1a1a1a">Long wall, box 1</text>
 <text x="60.00" y="141.00" font-size="3.30" text-anchor="start" fill="#3d3d3d" font-style="italic">Ukuta mrefu, sanduku 1</text>
 <text x="105.00" y="141.00" font-size="3.30" text-anchor="start" fill="#6b4a2b">Längsseite Kasten 1</text>
 <text x="146.00" y="141.00" font-size="3.30" text-anchor="end" fill="#1a1a1a">2</text>
-<text x="170.00" y="141.00" font-size="3.30" text-anchor="end" fill="#1a1a1a">33 mm</text>
-<text x="197.00" y="141.00" font-size="3.30" text-anchor="end" fill="#1a1a1a">42 mm</text>
+<text x="170.00" y="141.00" font-size="3.30" text-anchor="end" fill="#1a1a1a">25 mm</text>
+<text x="197.00" y="141.00" font-size="3.30" text-anchor="end" fill="#1a1a1a">46 mm</text>
 <text x="17.00" y="145.50" font-size="3.30" text-anchor="start" fill="#7a3e12" font-weight="bold">L2</text>
 <text x="26.00" y="145.50" font-size="3.30" text-anchor="start" fill="#1a1a1a">Long wall, box 2</text>
 <text x="60.00" y="145.50" font-size="3.30" text-anchor="start" fill="#3d3d3d" font-style="italic">Ukuta mrefu, sanduku 2</text>
 <text x="105.00" y="145.50" font-size="3.30" text-anchor="start" fill="#6b4a2b">Längsseite Kasten 2</text>
 <text x="146.00" y="145.50" font-size="3.30" text-anchor="end" fill="#1a1a1a">2</text>
-<text x="170.00" y="145.50" font-size="3.30" text-anchor="end" fill="#1a1a1a">48 mm</text>
-<text x="197.00" y="145.50" font-size="3.30" text-anchor="end" fill="#1a1a1a">42 mm</text>
+<text x="170.00" y="145.50" font-size="3.30" text-anchor="end" fill="#1a1a1a">40 mm</text>
+<text x="197.00" y="145.50" font-size="3.30" text-anchor="end" fill="#1a1a1a">46 mm</text>
 <text x="17.00" y="150.00" font-size="3.30" text-anchor="start" fill="#7a3e12" font-weight="bold">L3</text>
 <text x="26.00" y="150.00" font-size="3.30" text-anchor="start" fill="#1a1a1a">Long wall, box 3</text>
 <text x="60.00" y="150.00" font-size="3.30" text-anchor="start" fill="#3d3d3d" font-style="italic">Ukuta mrefu, sanduku 3</text>
 <text x="105.00" y="150.00" font-size="3.30" text-anchor="start" fill="#6b4a2b">Längsseite Kasten 3</text>
 <text x="146.00" y="150.00" font-size="3.30" text-anchor="end" fill="#1a1a1a">2</text>
-<text x="170.00" y="150.00" font-size="3.30" text-anchor="end" fill="#1a1a1a">68 mm</text>
-<text x="197.00" y="150.00" font-size="3.30" text-anchor="end" fill="#1a1a1a">42 mm</text>
+<text x="170.00" y="150.00" font-size="3.30" text-anchor="end" fill="#1a1a1a">60 mm</text>
+<text x="197.00" y="150.00" font-size="3.30" text-anchor="end" fill="#1a1a1a">46 mm</text>
 <text x="17.00" y="154.50" font-size="3.30" text-anchor="start" fill="#7a3e12" font-weight="bold">L4</text>
 <text x="26.00" y="154.50" font-size="3.30" text-anchor="start" fill="#1a1a1a">Long wall, box 4</text>
 <text x="60.00" y="154.50" font-size="3.30" text-anchor="start" fill="#3d3d3d" font-style="italic">Ukuta mrefu, sanduku 4</text>
 <text x="105.00" y="154.50" font-size="3.30" text-anchor="start" fill="#6b4a2b">Längsseite Kasten 4</text>
 <text x="146.00" y="154.50" font-size="3.30" text-anchor="end" fill="#1a1a1a">2</text>
-<text x="170.00" y="154.50" font-size="3.30" text-anchor="end" fill="#1a1a1a">98 mm</text>
-<text x="197.00" y="154.50" font-size="3.30" text-anchor="end" fill="#1a1a1a">42 mm</text>
+<text x="170.00" y="154.50" font-size="3.30" text-anchor="end" fill="#1a1a1a">90 mm</text>
+<text x="197.00" y="154.50" font-size="3.30" text-anchor="end" fill="#1a1a1a">46 mm</text>
 <text x="17.00" y="159.00" font-size="3.30" text-anchor="start" fill="#7a3e12" font-weight="bold">L5</text>
 <text x="26.00" y="159.00" font-size="3.30" text-anchor="start" fill="#1a1a1a">Long wall, box 5</text>
 <text x="60.00" y="159.00" font-size="3.30" text-anchor="start" fill="#3d3d3d" font-style="italic">Ukuta mrefu, sanduku 5</text>
 <text x="105.00" y="159.00" font-size="3.30" text-anchor="start" fill="#6b4a2b">Längsseite Kasten 5</text>
 <text x="146.00" y="159.00" font-size="3.30" text-anchor="end" fill="#1a1a1a">2</text>
-<text x="170.00" y="159.00" font-size="3.30" text-anchor="end" fill="#1a1a1a">143 mm</text>
-<text x="197.00" y="159.00" font-size="3.30" text-anchor="end" fill="#1a1a1a">42 mm</text>
-<text x="17.00" y="163.50" font-size="3.30" text-anchor="start" fill="#7a3e12" font-weight="bold">B1</text>
-<text x="26.00" y="163.50" font-size="3.30" text-anchor="start" fill="#1a1a1a">Bottom, box 1</text>
-<text x="60.00" y="163.50" font-size="3.30" text-anchor="start" fill="#3d3d3d" font-style="italic">Kitako, sanduku 1</text>
-<text x="105.00" y="163.50" font-size="3.30" text-anchor="start" fill="#6b4a2b">Boden Kasten 1</text>
-<text x="146.00" y="163.50" font-size="3.30" text-anchor="end" fill="#1a1a1a">1</text>
-<text x="170.00" y="163.50" font-size="3.30" text-anchor="end" fill="#1a1a1a">117 mm</text>
-<text x="197.00" y="163.50" font-size="3.30" text-anchor="end" fill="#1a1a1a">33 mm</text>
-<text x="17.00" y="168.00" font-size="3.30" text-anchor="start" fill="#7a3e12" font-weight="bold">B2</text>
-<text x="26.00" y="168.00" font-size="3.30" text-anchor="start" fill="#1a1a1a">Bottom, box 2</text>
-<text x="60.00" y="168.00" font-size="3.30" text-anchor="start" fill="#3d3d3d" font-style="italic">Kitako, sanduku 2</text>
-<text x="105.00" y="168.00" font-size="3.30" text-anchor="start" fill="#6b4a2b">Boden Kasten 2</text>
-<text x="146.00" y="168.00" font-size="3.30" text-anchor="end" fill="#1a1a1a">1</text>
-<text x="170.00" y="168.00" font-size="3.30" text-anchor="end" fill="#1a1a1a">117 mm</text>
-<text x="197.00" y="168.00" font-size="3.30" text-anchor="end" fill="#1a1a1a">48 mm</text>
-<text x="17.00" y="172.50" font-size="3.30" text-anchor="start" fill="#7a3e12" font-weight="bold">B3</text>
-<text x="26.00" y="172.50" font-size="3.30" text-anchor="start" fill="#1a1a1a">Bottom, box 3</text>
-<text x="60.00" y="172.50" font-size="3.30" text-anchor="start" fill="#3d3d3d" font-style="italic">Kitako, sanduku 3</text>
-<text x="105.00" y="172.50" font-size="3.30" text-anchor="start" fill="#6b4a2b">Boden Kasten 3</text>
-<text x="146.00" y="172.50" font-size="3.30" text-anchor="end" fill="#1a1a1a">1</text>
-<text x="170.00" y="172.50" font-size="3.30" text-anchor="end" fill="#1a1a1a">117 mm</text>
-<text x="197.00" y="172.50" font-size="3.30" text-anchor="end" fill="#1a1a1a">68 mm</text>
-<text x="17.00" y="177.00" font-size="3.30" text-anchor="start" fill="#7a3e12" font-weight="bold">B4</text>
-<text x="26.00" y="177.00" font-size="3.30" text-anchor="start" fill="#1a1a1a">Bottom, box 4</text>
-<text x="60.00" y="177.00" font-size="3.30" text-anchor="start" fill="#3d3d3d" font-style="italic">Kitako, sanduku 4</text>
-<text x="105.00" y="177.00" font-size="3.30" text-anchor="start" fill="#6b4a2b">Boden Kasten 4</text>
-<text x="146.00" y="177.00" font-size="3.30" text-anchor="end" fill="#1a1a1a">1</text>
-<text x="170.00" y="177.00" font-size="3.30" text-anchor="end" fill="#1a1a1a">117 mm</text>
-<text x="197.00" y="177.00" font-size="3.30" text-anchor="end" fill="#1a1a1a">98 mm</text>
-<text x="17.00" y="181.50" font-size="3.30" text-anchor="start" fill="#7a3e12" font-weight="bold">B5</text>
-<text x="26.00" y="181.50" font-size="3.30" text-anchor="start" fill="#1a1a1a">Bottom, box 5</text>
-<text x="60.00" y="181.50" font-size="3.30" text-anchor="start" fill="#3d3d3d" font-style="italic">Kitako, sanduku 5</text>
-<text x="105.00" y="181.50" font-size="3.30" text-anchor="start" fill="#6b4a2b">Boden Kasten 5</text>
-<text x="146.00" y="181.50" font-size="3.30" text-anchor="end" fill="#1a1a1a">1</text>
-<text x="170.00" y="181.50" font-size="3.30" text-anchor="end" fill="#1a1a1a">117 mm</text>
-<text x="197.00" y="181.50" font-size="3.30" text-anchor="end" fill="#1a1a1a">143 mm</text>
-<text x="17.00" y="188.00" font-size="3.30" text-anchor="start" fill="#7a3e12" font-weight="bold">K</text>
-<text x="26.00" y="188.00" font-size="3.30" text-anchor="start" xml:space="preserve"><tspan fill="#1a1a1a">paper angles, strip 30 mm wide · </tspan><tspan fill="#1a1a1a" font-style="italic">pembe za karatasi, upana mm 30</tspan><tspan fill="#6b4a2b"> · Papierwinkel, Streifen 30 mm</tspan></text>
-<text x="26.00" y="192.50" font-size="3.20" text-anchor="start" fill="#333">box · sanduku · Kasten 1:  4 × 46,  2 × 33,  2 × 117 mm</text>
-<text x="26.00" y="196.70" font-size="3.20" text-anchor="start" fill="#333">box · sanduku · Kasten 2:  4 × 46,  2 × 48,  2 × 117 mm</text>
-<text x="26.00" y="200.90" font-size="3.20" text-anchor="start" fill="#333">box · sanduku · Kasten 3:  4 × 46,  2 × 68,  2 × 117 mm</text>
-<text x="26.00" y="205.10" font-size="3.20" text-anchor="start" fill="#333">box · sanduku · Kasten 4:  4 × 46,  2 × 98,  2 × 117 mm</text>
-<text x="26.00" y="209.30" font-size="3.20" text-anchor="start" fill="#333">box · sanduku · Kasten 5:  4 × 46,  2 × 143,  2 × 117 mm</text>
-<text x="15.00" y="218.50" font-size="4.40" text-anchor="start" xml:space="preserve"><tspan fill="#1a1a1a" font-weight="bold">Tools and material · </tspan><tspan fill="#1a1a1a" font-style="italic" font-weight="bold">Vifaa</tspan><tspan fill="#6b4a2b" font-weight="bold"> · Werkzeug und Material</tspan></text>
-<text x="15.00" y="224.50" font-size="3.30" text-anchor="start" fill="#1a1a1a">· Sharp cutter knife, spare blades</text>
-<text x="108.00" y="224.50" font-size="3.30" text-anchor="start" fill="#3d3d3d" font-style="italic">Kisu kikali (cutter) na vipande vya akiba</text>
-<text x="17.60" y="228.40" font-size="3.30" text-anchor="start" fill="#6b4a2b">Scharfes Cuttermesser, Ersatzklingen</text>
-<text x="15.00" y="233.50" font-size="3.30" text-anchor="start" fill="#1a1a1a">· Steel ruler, square, pencil, cutting board</text>
-<text x="108.00" y="233.50" font-size="3.30" text-anchor="start" fill="#3d3d3d" font-style="italic">Rula ya chuma, pembemraba, penseli, ubao mnene wa kukatia</text>
-<text x="17.60" y="237.40" font-size="3.30" text-anchor="start" fill="#6b4a2b">Stahllineal, Winkel, Bleistift, Schneidunterlage</text>
-<text x="15.00" y="242.50" font-size="3.30" text-anchor="start" fill="#1a1a1a">· Bone folder or blunt knife back for folding</text>
-<text x="108.00" y="242.50" font-size="3.30" text-anchor="start" fill="#3d3d3d" font-style="italic">Kifaa cha kukunja au mgongo butu wa kisu</text>
-<text x="17.60" y="246.40" font-size="3.30" text-anchor="start" fill="#6b4a2b">Falzbein oder stumpfer Messerrücken zum Falzen</text>
-<text x="15.00" y="251.50" font-size="3.30" text-anchor="start" fill="#1a1a1a">· White glue (PVA wood glue), small brush, newspaper to cover the table</text>
-<text x="108.00" y="251.50" font-size="3.30" text-anchor="start" fill="#3d3d3d" font-style="italic">Gundi nyeupe (gundi ya mbao), brashi ndogo, magazeti ya kufunika meza</text>
-<text x="17.60" y="255.40" font-size="3.30" text-anchor="start" fill="#6b4a2b">Weißleim (Holzleim), kleiner Pinsel, Zeitungspapier zum Abdecken des Tisches</text>
-<text x="15.00" y="260.50" font-size="3.30" text-anchor="start" fill="#1a1a1a">· Weights (books, bricks) or clothes pegs for pressing</text>
-<text x="108.00" y="260.50" font-size="3.30" text-anchor="start" fill="#3d3d3d" font-style="italic">Vitu vizito (vitabu, matofali) au vibanio vya nguo vya kubana</text>
-<text x="17.60" y="264.40" font-size="3.30" text-anchor="start" fill="#6b4a2b">Gewichte (Bücher, Ziegel) oder Wäscheklammern zum Andrücken</text>
-<text x="15.00" y="269.50" font-size="3.30" text-anchor="start" fill="#1a1a1a">· Corrugated cardboard, copy paper A4 80 g</text>
-<text x="108.00" y="269.50" font-size="3.30" text-anchor="start" fill="#3d3d3d" font-style="italic">Kadibodi ya mawimbi ya kahawia, karatasi ya kawaida A4 80 g</text>
-<text x="17.60" y="273.40" font-size="3.30" text-anchor="start" fill="#6b4a2b">Wellpappe, Kopierpapier A4 80 g</text>
+<text x="170.00" y="159.00" font-size="3.30" text-anchor="end" fill="#1a1a1a">135 mm</text>
+<text x="197.00" y="159.00" font-size="3.30" text-anchor="end" fill="#1a1a1a">46 mm</text>
+<text x="17.00" y="165.50" font-size="3.30" text-anchor="start" fill="#7a3e12" font-weight="bold">K</text>
+<text x="26.00" y="165.50" font-size="3.30" text-anchor="start" xml:space="preserve"><tspan fill="#1a1a1a">paper angles, strip 30 mm wide · </tspan><tspan fill="#1a1a1a" font-style="italic">pembe za karatasi, upana mm 30</tspan><tspan fill="#6b4a2b"> · Papierwinkel, Streifen 30 mm</tspan></text>
+<text x="26.00" y="170.00" font-size="3.20" text-anchor="start" fill="#333">each inner box · kila sanduku la ndani · je Innenkasten:  4 × 46 mm</text>
+<text x="15.00" y="179.20" font-size="4.40" text-anchor="start" xml:space="preserve"><tspan fill="#1a1a1a" font-weight="bold">Tools and material · </tspan><tspan fill="#1a1a1a" font-style="italic" font-weight="bold">Vifaa</tspan><tspan fill="#6b4a2b" font-weight="bold"> · Werkzeug und Material</tspan></text>
+<text x="15.00" y="185.20" font-size="3.30" text-anchor="start" fill="#1a1a1a">· Sharp cutter knife, spare blades</text>
+<text x="108.00" y="185.20" font-size="3.30" text-anchor="start" fill="#3d3d3d" font-style="italic">Kisu kikali (cutter) na vipande vya akiba</text>
+<text x="17.60" y="189.10" font-size="3.30" text-anchor="start" fill="#6b4a2b">Scharfes Cuttermesser, Ersatzklingen</text>
+<text x="15.00" y="194.20" font-size="3.30" text-anchor="start" fill="#1a1a1a">· Steel ruler, square, pencil, cutting board</text>
+<text x="108.00" y="194.20" font-size="3.30" text-anchor="start" fill="#3d3d3d" font-style="italic">Rula ya chuma, pembemraba, penseli, ubao mnene wa kukatia</text>
+<text x="17.60" y="198.10" font-size="3.30" text-anchor="start" fill="#6b4a2b">Stahllineal, Winkel, Bleistift, Schneidunterlage</text>
+<text x="15.00" y="203.20" font-size="3.30" text-anchor="start" fill="#1a1a1a">· Bone folder or blunt knife back for folding</text>
+<text x="108.00" y="203.20" font-size="3.30" text-anchor="start" fill="#3d3d3d" font-style="italic">Kifaa cha kukunja au mgongo butu wa kisu</text>
+<text x="17.60" y="207.10" font-size="3.30" text-anchor="start" fill="#6b4a2b">Falzbein oder stumpfer Messerrücken zum Falzen</text>
+<text x="15.00" y="212.20" font-size="3.30" text-anchor="start" fill="#1a1a1a">· White glue (PVA wood glue), small brush, newspaper to cover the table</text>
+<text x="108.00" y="212.20" font-size="3.30" text-anchor="start" fill="#3d3d3d" font-style="italic">Gundi nyeupe (gundi ya mbao), brashi ndogo, magazeti ya kufunika meza</text>
+<text x="17.60" y="216.10" font-size="3.30" text-anchor="start" fill="#6b4a2b">Weißleim (Holzleim), kleiner Pinsel, Zeitungspapier zum Abdecken des Tisches</text>
+<text x="15.00" y="221.20" font-size="3.30" text-anchor="start" fill="#1a1a1a">· Weights (books, bricks) or clothes pegs for pressing</text>
+<text x="108.00" y="221.20" font-size="3.30" text-anchor="start" fill="#3d3d3d" font-style="italic">Vitu vizito (vitabu, matofali) au vibanio vya nguo vya kubana</text>
+<text x="17.60" y="225.10" font-size="3.30" text-anchor="start" fill="#6b4a2b">Gewichte (Bücher, Ziegel) oder Wäscheklammern zum Andrücken</text>
+<text x="15.00" y="230.20" font-size="3.30" text-anchor="start" fill="#1a1a1a">· Corrugated cardboard, copy paper A4 80 g</text>
+<text x="108.00" y="230.20" font-size="3.30" text-anchor="start" fill="#3d3d3d" font-style="italic">Kadibodi ya mawimbi ya kahawia, karatasi ya kawaida A4 80 g</text>
+<text x="17.60" y="234.10" font-size="3.30" text-anchor="start" fill="#6b4a2b">Wellpappe, Kopierpapier A4 80 g</text>
 <text x="15.00" y="290.00" font-size="3.00" text-anchor="start" fill="#666">NgarumaVTC · Lernkasten A7, Wellpappe</text>
 </svg>

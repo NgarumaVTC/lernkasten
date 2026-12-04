@@ -6,23 +6,23 @@ Die Winkel übertragen nur Zug und Schub, dafür reicht normales Papier.
 
 ## Aufbau
 
-1. **Fünf Innenkästen**, oben offen, alle gleich breit und hoch, verschieden tief. Jeder Kasten hat einen Boden,
-   2 Längsseiten (sie stehen auf dem Boden) und 2 Stirnwände (zwischen den Längsseiten).
-   Die Kanten werden **außen** mit Papierwinkeln verklebt: 4 senkrechte Ecken und 4 Bodenkanten.
+1. **Fünf Innenkästen ohne Boden**, oben offen, alle gleich breit und hoch, verschieden tief. Jeder Kasten hat
+   2 Stirnwände über die ganze Breite und 2 Längsseiten, die zwischen den Stirnwänden stehen. Die Trennwände
+   reichen also bis an die Außen-Längsseiten. Die 4 senkrechten Ecken werden **außen** mit Papierwinkeln verklebt.
 2. Die Innenkästen werden in einer Reihe **aneinandergeklebt**. Zwei Stirnwände nebeneinander ergeben die Trennwand.
 3. Der **Außenkasten** hat keine Winkel. Er wird mit Weißleim in Streifen auf den Block geklebt, nicht vollflächig,
    damit die Pappe nicht durchfeuchtet: zuerst der Boden unter den Block, dann die Stirnwände an die Enden,
    zuletzt die Längsseiten über alles. Beim Trocknen beschweren.
 
 So verdecken die Nachbarkästen und der Außenkasten die Papierwinkel weitgehend.
-In allen Wänden laufen die Wellen **senkrecht**, von oben sieht man also in die Wellen. In den Böden laufen sie längs.
+In allen Wänden laufen die Wellen **senkrecht**, von oben sieht man also in die Wellen. Im Außenboden laufen sie längs.
 
 ## Maße (t = 4 mm)
 
 | | |
 |---|---|
 | Außenmaß | 398 × 125 × 50 mm |
-| Lichte Breite / Höhe | 109 mm (Karte 105) / 42 mm, die Karte ragt 32 mm heraus |
+| Lichte Breite / Höhe | 109 mm (Karte 105) / 46 mm, die Karte ragt 28 mm heraus |
 | Fächer, lichte Länge | 25 / 40 / 60 / 90 / 135 mm (≈ 100 / 160 / 240 / 360 / 540 Karten) |
 | Trennwände | 2 t = 8 mm |
 
@@ -33,10 +33,9 @@ In allen Wänden laufen die Wellen **senkrecht**, von oben sieht man also in die
 | A | Außen-Längsseite | 2 | 398 × 50 |
 | E | Außen-Stirnwand | 2 | 117 × 50 |
 | U | Außenboden | 1 | 117 × 390 |
-| S | Stirnwand innen | 10 | 109 × 42 |
-| L1–L5 | Längsseite Kasten n | je 2 | 33 / 48 / 68 / 98 / 143 × 42 |
-| B1–B5 | Boden Kasten n | je 1 | 117 × 33 / 48 / 68 / 98 / 143 |
-| K | Papierwinkel, Streifen 30 mm, mittig gefalzt | 40 | 4 × 46, 2 × Kastenlänge, 2 × 117 je Kasten |
+| S | Stirnwand innen | 10 | 117 × 46 |
+| L1–L5 | Längsseite Kasten n | je 2 | 25 / 40 / 60 / 90 / 135 × 46 |
+| K | Papierwinkel, Streifen 30 mm, mittig gefalzt | 20 | 46 lang, 4 je Innenkasten |
 
 ## Erzeugen
 
@@ -62,8 +61,8 @@ Ränder einhält.
 | `schneidlade/bauplan.pdf` | Bauplan der Schneidlade, Schneidplan je Bogen (siehe unten) |
 | `schneidlade/schneidlade.FCStd` / `.step` | Modell der Schneidlade |
 
-Im Nest werden die Teile nicht gedreht, damit die Wellenrichtung stimmt. Bei 1200 × 800 passen 3 Kästen auf einen Bogen.
-Für 120 Kästen plus 5 % Ausschuss sind das **42 Bögen**. Dazu kommen etwa 1,6 Blatt Kopierpapier A4 je Kasten (knapp 200 Blatt für die Serie).
+Im Nest werden die Teile nicht gedreht, damit die Wellenrichtung stimmt. Bei 1200 × 800 passen 4 Kästen auf einen Bogen.
+Für 120 Kästen plus 5 % Ausschuss sind das **32 Bögen**. Dazu kommen etwa 0,6 Blatt Kopierpapier A4 je Kasten (72 Blatt für die Serie).
 
 ## Vor der Serie
 
@@ -89,9 +88,9 @@ Steckstifte halten sie, und für jedes Anschlagmaß gibt es ein eigenes Lochpaar
 niemand messen. Ein Seitenanschlag sorgt für rechtwinklige Ablängschnitte.
 
 Alle Teile sind Rechtecke, also wird in zwei Gängen geschnitten: erst Streifen vom Bogen, dann Ablängen.
-Die Anschlagmaße ergeben sich aus den Teilemaßen, bei t = 4 mm sind es 33, 42, 48, 50, 68, 98, 109, 117,
-143, 390 und 398 mm. Der Schneidplan ist ein reiner Streifenplan, damit jeder Schnitt durchgeht. Bei
-1200 × 800 ergibt er wie das Nest 3 Kästen je Bogen.
+Die Anschlagmaße ergeben sich aus den Teilemaßen, bei t = 4 mm sind es 25, 40, 46, 50, 60, 90, 117, 135,
+390 und 398 mm. Der Schneidplan ist ein reiner Streifenplan, damit jeder Schnitt durchgeht. Bei
+1200 × 800 ergibt er wie das Nest 4 Kästen je Bogen.
 
 Das Skript prüft:
 

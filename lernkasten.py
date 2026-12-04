@@ -9,15 +9,16 @@ Aufruf (headless):   freecadcmd lernkasten.py
 Kartonstärke testen: LERNKASTEN_T=3 freecadcmd lernkasten.py
 
 Aufbau:
-  1. Fünf offene Innenkästen, gleich breit und hoch, verschieden tief.
-     Je Kasten: Boden, 2 Längsseiten (stehen auf dem Boden), 2 Stirnwände
-     (zwischen den Längsseiten). Kanten außen mit Papierwinkeln verklebt.
+  1. Fünf Innenkästen ohne Boden, oben offen, gleich breit und hoch,
+     verschieden tief. Je Kasten: 2 Stirnwände über die ganze Breite (die
+     Trennwände reichen bis an die Außen-Längsseiten) und 2 Längsseiten
+     zwischen den Stirnwänden. Die 4 senkrechten Ecken außen mit Papierwinkeln.
   2. Die fünf Innenkästen aneinander geklebt (Trennwand = 2 Stirnwände).
   3. Außenkasten ohne Winkel mit Weißleim in Streifen auf den Block: Boden unter
      den Block, Stirnwände an die Enden, Längsseiten über alles.
 
-Wellen in allen Wänden senkrecht (von oben sieht man in die Wellen), in den
-Böden längs.
+Wellen in allen Wänden senkrecht (von oben sieht man in die Wellen), im
+Außenboden längs.
 
 Erzeugt in ./build/:
   lernkasten.FCStd   Zusammenbau + Parameter
@@ -69,7 +70,7 @@ FONT = "'Latin Modern Roman', 'CMU Serif', serif"
 # ═════════════════════════════════════════════════════════════════════
 
 WI = CARD_W + PLAY_W           # lichte Breite
-HI = H - 2 * T                 # Wandhöhe Innenkasten (steht auf Innen- und Außenboden)
+HI = H - T                     # Wandhöhe Innenkasten (steht auf dem Außenboden)
 WB = WI + 2 * T                # Breite Block (= Innenkasten außen)
 LBOX = [l + 2 * T for l in FACH]   # Länge der Innenkästen außen
 LB = sum(LBOX)                 # Länge Block
@@ -114,16 +115,12 @@ def part_table():
     p["A"] = (L, H, 2, "Außen-Längsseite", "Outer long wall", "Ukuta mrefu wa nje")
     p["E"] = (WB, H, 2, "Außen-Stirnwand", "Outer end wall", "Ukuta wa mwisho wa nje")
     p["U"] = (WB, LB, 1, "Außenboden", "Outer bottom", "Kitako cha nje")
-    p["S"] = (WI, HI, 2 * len(FACH), "Stirnwand innen", "Inner end wall",
+    p["S"] = (WB, HI, 2 * len(FACH), "Stirnwand innen", "Inner end wall",
               "Ukuta wa mwisho wa ndani")
-    for i, lb in enumerate(LBOX):
+    for i, f in enumerate(FACH):
         n = i + 1
-        p["L%d" % n] = (lb, HI, 2, "Längsseite Kasten %d" % n, "Long wall, box %d" % n,
+        p["L%d" % n] = (f, HI, 2, "Längsseite Kasten %d" % n, "Long wall, box %d" % n,
                         "Ukuta mrefu, sanduku %d" % n)
-    for i, lb in enumerate(LBOX):
-        n = i + 1
-        p["B%d" % n] = (WB, lb, 1, "Boden Kasten %d" % n, "Bottom, box %d" % n,
-                        "Kitako, sanduku %d" % n)
     return p
 
 
@@ -138,14 +135,13 @@ def build_parts():
     asm.append(("Aussen_Stirn_Fach5", "E", box(L - T, T, 0, T, WB, H)))
     asm.append(("Aussen_Seite_vorn", "A", box(0, 0, 0, L, T, H)))
     asm.append(("Aussen_Seite_hinten", "A", box(0, W - T, 0, L, T, H)))
-    # Innenkästen
-    for i, (x0, lb) in enumerate(zip(BOX_X, LBOX)):
+    # Innenkästen ohne Boden: Stirnwände über die ganze Breite, Längsseiten dazwischen
+    for i, (x0, lb, f) in enumerate(zip(BOX_X, LBOX, FACH)):
         n = i + 1
-        asm.append(("Kasten%d_Boden" % n, "B%d" % n, box(x0, T, T, lb, WB, T)))
-        asm.append(("Kasten%d_Seite_vorn" % n, "L%d" % n, box(x0, T, 2 * T, lb, T, HI)))
-        asm.append(("Kasten%d_Seite_hinten" % n, "L%d" % n, box(x0, W - 2 * T, 2 * T, lb, T, HI)))
-        asm.append(("Kasten%d_Stirn_a" % n, "S", box(x0, 2 * T, 2 * T, T, WI, HI)))
-        asm.append(("Kasten%d_Stirn_b" % n, "S", box(x0 + lb - T, 2 * T, 2 * T, T, WI, HI)))
+        asm.append(("Kasten%d_Stirn_a" % n, "S", box(x0, T, T, T, WB, HI)))
+        asm.append(("Kasten%d_Stirn_b" % n, "S", box(x0 + lb - T, T, T, T, WB, HI)))
+        asm.append(("Kasten%d_Seite_vorn" % n, "L%d" % n, box(x0 + T, T, T, f, T, HI)))
+        asm.append(("Kasten%d_Seite_hinten" % n, "L%d" % n, box(x0 + T, W - 2 * T, T, f, T, HI)))
     # Stückzahlen gegen Zusammenbau prüfen
     for k, (_, cnt, *_r) in prof.items():
         got = sum(1 for _, kk, _ in asm if kk == k)
@@ -154,10 +150,9 @@ def build_parts():
 
 
 def angles_of_box(lb):
-    """Papierwinkel eines Innenkastens: Liste (Kante, Länge)."""
-    return ([("vertical", H - T)] * 4 +
-            [("bottom long", lb)] * 2 +
-            [("bottom end", WB)] * 2)
+    """Papierwinkel eines Innenkastens: Liste (Kante, Länge). Ohne Boden nur die
+    4 senkrechten Ecken."""
+    return [("vertical", HI)] * 4
 
 
 def angle_solids(x0, lb):
@@ -173,12 +168,6 @@ def angle_solids(x0, lb):
             s.append(box(xc if sx > 0 else xc - a, yc - k if sy > 0 else yc, z0, a, k, z1 - z0))
             # Schenkel auf der Stirnseite
             s.append(box(xc - k if sx > 0 else xc, yc if sy > 0 else yc - a, z0, k, a, z1 - z0))
-    for yc, sy in ((y0, 1), (y1, -1)):
-        s.append(box(x0, yc - k if sy > 0 else yc, z0, lb, k, a))
-        s.append(box(x0, yc if sy > 0 else yc - a, z0 - k, lb, a, k))
-    for xc, sx in ((x0, 1), (x1, -1)):
-        s.append(box(xc - k if sx > 0 else xc, y0, z0, k, WB, a))
-        s.append(box(xc if sx > 0 else xc - a, y0, z0 - k, a, WB, k))
     return s
 
 
@@ -691,8 +680,8 @@ def zuschnitt(prof, plan, strips, board_info):
     b += text(12, y, "Papierwinkel (Kopierpapier 80 g/m²)", 3.8, style="b")
     y += 5.2
     for ln in wrap("Streifen %.0f mm breit, mittig gefalzt (Schenkel %.0f mm). Je Innenkasten "
-                   "4 senkrechte Ecken à %.0f mm und 4 Bodenkanten, alle außen. Der Außenkasten "
-                   "hat keine Winkel." % (2 * ANGLE_LEG, ANGLE_LEG, H - T), 72):
+                   "nur die 4 senkrechten Ecken à %.0f mm, außen. Die Innenkästen haben keinen "
+                   "Boden, der Außenkasten hat keine Winkel." % (2 * ANGLE_LEG, ANGLE_LEG, HI), 72):
         b += text(12, y, ln, 3.3)
         y += 4.4
     lens = {}
@@ -793,7 +782,7 @@ def zuschnitt_plan(plan, x0, y0, ww, y_max):
                 b += text(x0 + cw0 + i * cw, y, cell, 3.1, fill=ACCENT)
         y += 4.3
     b += '<path d="M%.1f,%.1f H%.1f" stroke="#888" stroke-width="0.2"/>\n' % (x0, y - 3, x0 + ww)
-    n_set = len(lengths) + len({w for w, *_r in plan})
+    n_set = len(set(lengths) | {round(w, 2) for w, *_r in plan})
     n_cut = len(plan) + sum(len(st) for *_r, st in plan)
     b += text(x0, y + 1, "%d Streifen, %d Anschlagmaße, %d Schnitte (ohne Rand). Reststücke sind "
               "Abfall." % (len(plan), n_set, n_cut), 2.9, style="i")
@@ -952,13 +941,13 @@ TOOLS = [   # (englisch, kiswahili, deutsch)
 def steps():
     return [
         ("Cut all parts from the list. In every wall the flutes run up and down: from above you "
-         "look into the open flutes. In the bottoms the flutes run along the long side. Cut with "
+         "look into the open flutes. In the outer bottom U the flutes run along the long side. Cut with "
          "several light strokes along the steel ruler, keep the corners square.",
          "Kata vipande vyote vya orodha. Katika kila ukuta mawimbi yanaenda juu na chini: ukitazama "
-         "kutoka juu unaona matundu ya mawimbi. Katika vitako mawimbi yanafuata upande mrefu. Kata "
+         "kutoka juu unaona matundu ya mawimbi. Katika kitako cha nje U mawimbi yanafuata upande mrefu. Kata "
          "kwa mipigo kadhaa myepesi kando ya rula ya chuma, pembe ziwe za mraba.",
          "Alle Teile nach der Liste zuschneiden. In allen Wänden laufen die Wellen senkrecht: "
-         "Von oben sieht man in die offenen Wellen. In den Böden laufen die Wellen längs. Mit "
+         "Von oben sieht man in die offenen Wellen. Im Außenboden U laufen die Wellen längs. Mit "
          "mehreren leichten Zügen am Stahllineal entlang schneiden, die Ecken rechtwinklig halten."),
         ("Cut paper strips %.0f mm wide and fold each one lengthwise in the middle, so that it "
          "forms an angle with two legs of %.0f mm. Cut them to the lengths in the list."
@@ -969,34 +958,35 @@ def steps():
          "Papierstreifen %.0f mm breit schneiden und jeden der Länge nach mittig falzen, so dass "
          "ein Winkel mit zwei Schenkeln von je %.0f mm entsteht. Auf die Längen der Liste ablängen."
          % (2 * ANGLE_LEG, ANGLE_LEG)),
-        ("Build one inner box: put the two long walls L on the bottom B, the two end walls S "
-         "stand between them. Glue the paper angles on the outside: first the 4 bottom edges, "
-         "then the 4 upright corners. Thin the white glue with a little water, brush it thinly "
-         "onto the angle, press it on firmly and smooth it with the bone folder.",
-         "Jenga sanduku moja la ndani: weka kuta mbili ndefu L juu ya kitako B, kuta mbili za "
-         "mwisho S zinasimama katikati yake. Gundisha pembe za karatasi kwa nje: kwanza kingo 4 za "
-         "chini, kisha pembe 4 zilizosimama. Changanya gundi nyeupe na maji kidogo, ipake kwa "
-         "brashi kwa safu nyembamba kwenye pembe, ibonyeze kwa nguvu na uilainishe kwa kifaa "
-         "cha kukunja.",
-         "Einen Innenkasten bauen: Die beiden Längsseiten L auf den Boden B stellen, die beiden "
-         "Stirnwände S stehen dazwischen. Die Papierwinkel außen aufkleben, zuerst die 4 "
-         "Bodenkanten, dann die 4 senkrechten Ecken. Weißleim mit wenig Wasser verdünnen, dünn "
-         "mit dem Pinsel auf den Winkel streichen, fest andrücken und mit dem Falzbein "
-         "glattstreichen."),
+        ("Build one inner box, it has no bottom: stand the two end walls S on a flat table, the "
+         "two long walls L stand between them, flush with the edges of S. Glue a paper angle on "
+         "the outside of each of the 4 upright corners. Thin the white glue with a little water, "
+         "brush it thinly onto the angle, press it on firmly and smooth it with the bone folder.",
+         "Jenga sanduku moja la ndani, halina kitako: simamisha kuta mbili za mwisho S juu ya "
+         "meza tambarare, kuta mbili ndefu L zinasimama katikati yake, sawa na kingo za S. "
+         "Gundisha pembe ya karatasi kwa nje kwenye kila moja ya pembe 4 zilizosimama. Changanya "
+         "gundi nyeupe na maji kidogo, ipake kwa brashi kwa safu nyembamba kwenye pembe, "
+         "ibonyeze kwa nguvu na uilainishe kwa kifaa cha kukunja.",
+         "Einen Innenkasten bauen, er hat keinen Boden: Die beiden Stirnwände S auf einen ebenen "
+         "Tisch stellen, die beiden Längsseiten L stehen dazwischen, bündig mit den Kanten von S. "
+         "Auf jede der 4 senkrechten Ecken außen einen Papierwinkel kleben. Weißleim mit wenig "
+         "Wasser verdünnen, dünn mit dem Pinsel auf den Winkel streichen, fest andrücken und mit "
+         "dem Falzbein glattstreichen."),
         ("Make all five inner boxes 1 to 5 this way. Each box must be square and a card must "
-         "fit in easily. The number of the box is the number on L and B.",
+         "fit in easily. The number of the box is the number on L.",
          "Tengeneza masanduku yote matano ya ndani 1 hadi 5 kwa njia hii. Kila sanduku liwe la "
-         "mraba na kadi iingie kwa urahisi. Namba ya sanduku ni namba iliyo kwenye L na B.",
+         "mraba na kadi iingie kwa urahisi. Namba ya sanduku ni namba iliyo kwenye L.",
          "So alle fünf Innenkästen 1 bis 5 bauen. Jeder Kasten muss rechtwinklig sein, und eine "
-         "Karte muss leicht hineinpassen. Die Nummer des Kastens ist die Nummer auf L und B."),
+         "Karte muss leicht hineinpassen. Die Nummer des Kastens ist die Nummer auf L."),
         ("Glue the inner boxes together in a row, 1 to 5. Put thin lines of white glue on the "
-         "end walls that touch, align bottoms and top edges, press and hold for a minute.",
+         "end walls that touch, stand them on the flat table so the lower and top edges are "
+         "flush, press and hold for a minute.",
          "Gundisha masanduku ya ndani pamoja kwa mstari, 1 hadi 5. Weka mistari myembamba ya "
-         "gundi nyeupe kwenye kuta za mwisho zinazogusana, linganisha vitako na kingo za juu, "
-         "bonyeza na ushikilie kwa dakika moja.",
+         "gundi nyeupe kwenye kuta za mwisho zinazogusana, yasimamishe juu ya meza tambarare ili "
+         "kingo za chini na za juu ziwe sawa, bonyeza na ushikilie kwa dakika moja.",
          "Die Innenkästen in einer Reihe aneinanderkleben, 1 bis 5. Auf die Stirnwände, die "
-         "sich berühren, dünne Streifen Weißleim geben, Böden und Oberkanten bündig "
-         "ausrichten, andrücken und eine Minute halten."),
+         "sich berühren, dünne Streifen Weißleim geben, auf dem ebenen Tisch stehend Unter- und "
+         "Oberkanten bündig ausrichten, andrücken und eine Minute halten."),
         ("Outer box, no angles needed: glue the outer bottom U under the row, then the outer "
          "end walls E to both ends, then the outer long walls A over everything. Put undiluted "
          "white glue in thin lines on each part, not on the whole surface, so the cardboard "
@@ -1117,10 +1107,9 @@ def montage(prof, asm, strips):
                              (" · Papierwinkel, Streifen %.0f mm" % (2 * ANGLE_LEG), "", DE_INK)],
                    3.3)
     y += 4.5
-    for i, lb in enumerate(LBOX):
-        b += text(c_en, y, "box · sanduku · Kasten %d:  4 × %.0f,  2 × %.0f,  2 × %.0f mm"
-                  % (i + 1, H - T, lb, WB), 3.2, fill="#333")
-        y += 4.2
+    b += text(c_en, y, "each inner box · kila sanduku la ndani · je Innenkasten:  4 × %.0f mm"
+              % HI, 3.2, fill="#333")
+    y += 4.2
     y += 5
     b += text_runs(15, y, [("Tools and material · ", "b", INK_T), ("Vifaa", "bi", INK_T),
                            (" · Werkzeug und Material", "b", DE_INK)], 4.4)
@@ -1138,7 +1127,7 @@ def montage(prof, asm, strips):
     # Seite 2: Innenkasten
     x0, lb = BOX_X[2], LBOX[2]
     own = [(n, k, s) for n, k, s in asm if n.startswith("Kasten3_")]
-    expl = {"Boden": V(0, 0, -30), "Seite_vorn": V(0, -40, 0), "Seite_hinten": V(0, 40, 0),
+    expl = {"Seite_vorn": V(0, -40, 0), "Seite_hinten": V(0, 40, 0),
             "Stirn_a": V(-35, 0, 0), "Stirn_b": V(35, 0, 0)}
     ex = []
     for n, k, s in own:
