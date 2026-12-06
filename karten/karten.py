@@ -13,6 +13,11 @@ schiefem Schnitt vollständig bleibt.
     ./karten.py                    # leitner.txt -> build/leitner.pdf
     ./karten.py datei.txt          # datei.txt   -> build/datei.pdf
     ./karten.py --blanko 1         # zusätzlich build/blanko.pdf, 1 Blatt leere Karten
+    ./karten.py leitner.sw.txt     # Kiswahili: Endung .sw.txt -> build/leitner.sw.pdf
+
+Eine Datei auf .sw.txt ist Kiswahili: Nummer „Na.“, Fußzeile „Ukurasa“, Trennung
+englisch (babel kennt für Kiswahili keine Trennmuster, und der Satz zum Laut-Sagen ist
+englisch).
 
 Drucken: A4, tatsächliche Größe (100 %, nicht „an Seite anpassen“), beidseitig,
 lange Kante.
@@ -43,7 +48,7 @@ PREAMBLE = r"""\documentclass{article}
 \usepackage[paperwidth=210mm,paperheight=297mm,margin=0mm]{geometry}
 \usepackage[T1]{fontenc}
 \usepackage[utf8]{inputenc}
-\usepackage[ngerman]{babel}
+\usepackage[%(babel)s]{babel}
 \usepackage{lmodern}
 \usepackage{tikz}
 \pagestyle{empty}
@@ -192,7 +197,7 @@ def page_tex(cards, back, cutlines, foot):
     return "\n".join(s)
 
 
-def build(sheets, src, out_pdf):
+def build(sheets, src, out_pdf, sw=False):
     """sheets: Liste von (vorderseiten, rückseiten), je bis zu 8 (text, links, rechts)."""
     h, d = git_info(src)
     name = tex_escape(os.path.relpath(src, os.path.dirname(HERE)))
@@ -201,9 +206,11 @@ def build(sheets, src, out_pdf):
     for k, (front, back) in enumerate(sheets):
         for side, cards in ((0, front), (1, back)):
             p = 2 * k + side + 1
-            foot = (name, "%s, %s" % (tex_escape(h), d), "Seite %d/%d" % (p, n_pages))
+            foot = (name, "%s, %s" % (tex_escape(h), d),
+                    "%s %d/%d" % ("Ukurasa" if sw else "Seite", p, n_pages))
             body.append(page_tex(cards, side == 1, side == 0, foot))
-    tex = (PREAMBLE + "\\newcommand\\fitsizes{%s}\n\\begin{document}\n%s\n\\end{document}\n"
+    tex = (PREAMBLE.replace("%(babel)s", "british" if sw else "ngerman")
+           + "\\newcommand\\fitsizes{%s}\n\\begin{document}\n%s\n\\end{document}\n"
            % (SIZES, "\n".join(body)))
 
     tmp = tempfile.mkdtemp(prefix="karten-")
@@ -235,17 +242,18 @@ def main():
     src = os.path.abspath(a.anki)
     cards = read_anki(src)
     per = COLS * ROWS
+    sw = src.endswith(".sw.txt")
     sheets = []
     for k in range(0, len(cards), per):
         front, back = [], []
         for j, (q, ans, tags) in enumerate(cards[k:k + per]):
-            nr = "Nr.~%d" % (k + j + 1)
+            nr = "%s~%d" % ("Na." if sw else "Nr.", k + j + 1)
             tag = tex_escape(tags.replace("::", " · ").strip())
             front.append((html_to_tex(q), tag, nr))
             back.append((html_to_tex(ans), tag, nr))
         sheets.append((front, back))
     base = os.path.splitext(os.path.basename(src))[0]
-    build(sheets, src, os.path.join(HERE, "build", base + ".pdf"))
+    build(sheets, src, os.path.join(HERE, "build", base + ".pdf"), sw)
 
     if a.blanko:
         empty = [("", "", "")] * per

@@ -1,0 +1,22 @@
+#separator:tab
+#html:true
+#notetype:Basic
+#deck:Lernkasten::Leitner (Kiswahili)
+#columns:Front	Back	Tags
+#tags column:3
+The learning box: what is the main idea?	Usichokijua <b>bado</b>, kifanyie mazoezi <b>mara nyingi</b>.<br>Unachokijua <b>tayari</b>, kifanyie mazoezi <b>mara chache</b>.<br><b>Sema:</b> <i>Practise often what you do not know yet.</i>	Leitner
+What is on a flashcard?	Mbele <b>swali</b>, nyuma <b>jibu</b>.<br>Swali <b>moja</b> tu kwa kila kadi.<br><b>Sema:</b> <i>One question per card.</i>	Leitner
+Why do I write my cards myself?	Unajifunza tayari <b>wakati wa kuandika</b>.<br><b>Sema:</b> <i>Writing is learning.</i>	Leitner
+Where does a new card go?	<b>Nyuma</b> katika <b>chumba 1</b>.<br><b>Sema:</b> <i>New cards go to the back of compartment one.</i>	Leitner
+From where do I take a card?	Daima <b>kutoka mbele</b> ya chumba.<br><b>Sema:</b> <i>Always take a card from the front.</i>	Leitner
+I knew the card. Where does it go?	<b>Chumba kimoja mbele</b>, nyuma kabisa.<br><b>Sema:</b> <i>Correct: one compartment forward.</i>	Leitner
+I did not know the card. Where does it go?	<b>Rudi chumba 1</b>, kutoka chumba chochote.<br><b>Sema:</b> <i>Wrong: back to compartment one.</i>	Leitner
+Almost right, or right by guessing.<br>Did I know it?	<b>Hapana.</b><br>Kuwa mkweli kwako mwenyewe.<br><b>Sema:</b> <i>Almost right is wrong.</i>	Leitner
+When do I practise which compartment?	Chumba 1: <b>kila</b> siku ya kujifunza<br>Chumba 2: mara mbili kwa wiki<br>Chumba 3: mara moja kwa wiki<br>Chumba 4: kila wiki mbili<br>Chumba 5: mara moja kwa mwezi<br><b>Sema:</b> <i>Compartment one every day.</i>	Leitner
+A compartment is almost full. What do I do?	Kifanyie mazoezi <b>hata hivyo</b>, mpaka kuna nafasi tena.<br>Chumba 1 kikijaa: <b>usiandike kadi mpya</b>.<br><b>Sema:</b> <i>Compartment one full: no new cards.</i>	Leitner
+How long do I practise each day?	<b>Dakika 10 hadi 15.</b><br>Kila siku kwa muda mfupi ni bora kuliko mara moja kwa wiki kwa muda mrefu.<br><b>Sema:</b> <i>Short and every day.</i>	Leitner
+How many new cards do I write in one day?	<b>Si zaidi ya 5 hadi 10.</b><br><b>Sema:</b> <i>Ten new cards a day at most.</i>	Leitner
+A card is wrong again and again. What helps?	Igawe katika <b>kadi kadhaa ndogo</b>.<br><b>Sema:</b> <i>Split it into small cards.</i>	Leitner
+I knew a card from compartment 5. What now?	<b>Imekwisha!</b> Itoe kwenye sanduku na uihifadhi.<br>Kabla ya mtihani, pitia kadi hizi tena. Usichokijua tena kinarudi chumba 1.<br><b>Sema:</b> <i>Before the test, go through them again.</i>	Leitner
+In the lesson: when do I write a card?	Kwa <b>neno jipya</b>, <b>kanuni</b>, <b>fomula</b>, kila kitu kilichozungushiwa mstari ubaoni.<br>Muda ukikosekana: andika <b>swali</b> tu, jibu nyumbani.<br><b>Sema:</b> <i>New word, new rule: write a card.</i>	Leitner
+I do not know the answer. Where do I look?	Kwanza <b>daftari na kitabu</b>, kisha mwalimu.<br>AI inakosea wakati mwingine: hakiki jibu lake kwa kitabu.<br><b>Sema:</b> <i>First the notebook and the book.</i>	Leitner

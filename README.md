@@ -118,4 +118,4 @@ Klingen (Abbrechklingen 18 mm) bringen wir aus Deutschland mit.
 
 ## Lernkarten
 
-[`karten/`](karten/README.md): Lernkarten DIN A7 doppelseitig auf A4 zum Ausschneiden, Inhalt als Anki-Textdatei. Dabei 40 Karten zum Leitner-Prinzip und ein Bogen Blankokarten.
+[`karten/`](karten/README.md): Lernkarten DIN A7 doppelseitig auf A4 zum Ausschneiden, Inhalt als Anki-Textdatei. Dabei 16 Karten zum Leitner-Prinzip, deutsch und für Tanzania (Frage englisch, Antwort Kiswahili, ungeprüft), und ein Bogen Blankokarten.

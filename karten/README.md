@@ -5,9 +5,16 @@ doppelseitig: 8 Karten je Blatt, Vorderseite Frage, Rückseite Antwort.
 
 | Datei | Inhalt |
 |---|---|
-| [`leitner.txt`](leitner.txt) | 40 Karten zum Leitner-Prinzip, nach [`../lernkasten_anleitung.org`](../lernkasten_anleitung.org) |
-| [`build/leitner.pdf`](build/leitner.pdf) | 5 Bögen, 10 Seiten |
+| [`leitner.txt`](leitner.txt) | 16 Karten zum Leitner-Prinzip, nach [`../lernkasten_anleitung.org`](../lernkasten_anleitung.org) |
+| [`build/leitner.pdf`](build/leitner.pdf) | 2 Bögen, 4 Seiten |
+| [`leitner.sw.txt`](leitner.sw.txt) | dieselben 16 Karten für Tanzania: Frage englisch, Antwort Kiswahili mit einem englischen Satz zum Laut-Sagen (*Sema*); ungeprüft |
+| [`build/leitner.sw.pdf`](build/leitner.sw.pdf) | 2 Bögen, 4 Seiten |
 | [`build/blanko.pdf`](build/blanko.pdf) | 1 Bogen leere Karten (Rahmen, Schneidlinien) |
+
+Am 06.12.2026 von 40 auf 16 Karten verdichtet: Was zusammengehört, steht auf einer Karte
+(alle fünf Fächer mit ihrem Rhythmus, „fast richtig“ und „geraten“), Randthemen wie Bus,
+Federmäppchen und Vokabeln umdrehen sind weggefallen. Ohne „kann/soll“ im Sinn von Dürfen
+oder Empfehlen: Befehl, Verbot oder „höchstens“. Fach heißt auf Kiswahili *chumba*.
 
 ## Zwischenformat: Anki
 
