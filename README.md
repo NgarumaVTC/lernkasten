@@ -51,7 +51,7 @@ Ränder einhält.
 
 | Datei in `build/` | Inhalt |
 |---|---|
-| `lernkasten_anleitung.pdf` | Anleitung für die Schülerinnen (siehe unten) |
+| `lernkasten_anleitung.pdf` | Anleitung für die Schülerinnen (siehe unten), `.sw.pdf` auf Kiswahili |
 | `lernkasten.FCStd` / `.step` | Zusammenbau, Parameter-Tabelle |
 | `dxf/<teil>.dxf` | Einzelteile (Layer `AUSSEN` schneiden, `INFO` = Wellenpfeil) |
 | `zuschnitt.pdf` | Teileliste, Streifenplan für einen Kasten mit Ablängtabelle (Arbeitsschritte statt Fläche optimiert), Papierwinkel, Bedarf für die Serie |
@@ -115,6 +115,7 @@ Klingen (Abbrechklingen 18 mm) bringen wir aus Deutschland mit.
 ## Anleitung für die Schülerinnen
 
 [`lernkasten_anleitung.org`](lernkasten_anleitung.org): wie man mit dem Lernkasten lernt (Leitner-Prinzip, Lernplan, Blankokarten im Unterricht, offene Fragen klären), in einfacher Sprache ab Klasse 5. PDF in [`build/lernkasten_anleitung.pdf`](build/lernkasten_anleitung.pdf), gebaut mit `./build_anleitung.sh`.
+Für Tanzania auf Kiswahili, die Fachwörter dazu auf Englisch: [`lernkasten_anleitung.sw.org`](lernkasten_anleitung.sw.org), PDF in [`build/lernkasten_anleitung.sw.pdf`](build/lernkasten_anleitung.sw.pdf). Beispiele und Alltag angepasst (Kilimanjaro, daladala, mtihani); noch nicht von einer Swahili-Lehrkraft geprüft.
 
 ## Lernkarten
 

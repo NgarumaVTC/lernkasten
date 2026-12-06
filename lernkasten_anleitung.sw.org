@@ -1,0 +1,284 @@
+#+TITLE: Jinsi ya kujifunza kwa sanduku la kadi
+#+SUBTITLE: Mwongozo kwa wanafunzi · How to learn with the learning box
+#+LANGUAGE: sw
+#+OPTIONS: toc:nil num:nil author:nil date:nil
+#+LATEX_CLASS_OPTIONS: [a4paper,11pt]
+#+LATEX_HEADER: \usepackage[british]{babel}
+#+LATEX_HEADER: \usepackage{lmodern}
+#+LATEX_HEADER: \usepackage{fancyhdr,lastpage}
+#+LATEX_HEADER: \InputIfFileExists{gitinfo.tex}{}{\newcommand\githash{bila git}\newcommand\gitdate{\today}}
+#+LATEX_HEADER: \fancypagestyle{plain}{\fancyhf{}\renewcommand\headrulewidth{0pt}\fancyfoot[L]{\footnotesize\texttt{\jobname.org}}\fancyfoot[C]{\footnotesize\texttt{\githash}, \gitdate}\fancyfoot[R]{\footnotesize Ukurasa \thepage/\pageref*{LastPage}}}
+#+LATEX_HEADER: \pagestyle{plain}
+
+# Fassung für Tanzania von lernkasten_anleitung.org (deutsch, maßgeblich), 06.12.2026.
+# Kiswahili trägt, die Fachwörter stehen beim ersten Auftreten auch auf Englisch. Dieselben
+# Wörter wie karten/leitner.sw.txt: Fach = chumba, Lernkasten = sanduku la kadi.
+# Angepasst: Beispiele (Kilimanjaro statt Gizeh, Englisch statt zweiter Fremdsprache),
+# Klassenarbeit = mtihani, Bus = daladala, Nachhilfe = masomo ya ziada (tuition).
+# Ohne -weza (SMCP): Befehl, Verbot oder Aussage. Ungeprüft: Prüfung durch eine
+# Swahili-Lehrkraft vor Ort steht aus.
+
+* Sanduku la kadi ni nini? (/learning box/)
+
+Sanduku la kadi ni sanduku la kuweka kadi za kujifunzia (/flashcards/). Lina
+*vyumba vitano* (/compartments/). Chumba cha kwanza ni chembamba, cha mwisho
+ni kipana.
+
+Wazo hili ni la Sebastian Leitner. Aliliandika miaka 50 hivi iliyopita. Kwa
+hiyo linaitwa *kanuni ya Leitner* (/Leitner system/).
+
+Kanuni ni rahisi:
+
+- Usichokijua *bado*, kifanyie mazoezi *mara nyingi*.
+- Unachokijua *tayari*, kifanyie mazoezi *mara chache*.
+
+Hivyo hupotezi muda kwa vitu unavyovijua tayari. Na vitu vigumu vinarudi
+tena na tena, mpaka umevijua.
+
+Sanduku letu ni la kadi za ukubwa A7 (sm 10.5 × sm 7.4). Idadi ya kadi
+zinazoingia, takribani:
+
+| Chumba | Nafasi ya kadi takribani |
+|--------+--------------------------|
+|      1 |                      100 |
+|      2 |                      160 |
+|      3 |                      240 |
+|      4 |                      360 |
+|      5 |                      540 |
+
+* Kuandika kadi
+
+- Upande wa *mbele* (/front/): swali.
+- Upande wa *nyuma* (/back/): jibu.
+- Swali *moja* tu kwa kila kadi. Usibane maswali matatu kwenye kadi moja.
+- Andika kwa ufupi na kwa uwazi. Kadi mbili ndogo ni bora kuliko kadi moja
+  iliyojaa.
+- Juu pembeni andika kwa herufi ndogo jina la somo, kwa mfano “E” kwa
+  Kiingereza au “M” kwa Hisabati.
+
+Mifano:
+
+| Mbele                                            | Nyuma                                |
+|--------------------------------------------------+--------------------------------------|
+| E: kipepeo                                       | butterfly                            |
+| M: Mzunguko wa mstatili unakokotolewaje?         | 2 × urefu + 2 × upana                |
+| Bio: Sehemu tatu za mdudu ni zipi?               | kichwa, kifua, tumbo                 |
+| Jio: Mlima mrefu kuliko yote Afrika ni upi?      | Kilimanjaro, m 5895                  |
+
+Andika kadi zako *mwenyewe*. Unajifunza tayari wakati wa kuandika.
+
+* Jinsi ya kujifunza
+
+** Kadi mpya
+
+Kadi mpya zinaingia daima *nyuma* katika chumba 1.
+
+** Kujipima kwa kadi moja
+
+1. Chukua kadi iliyo *mbele kabisa* ya chumba.
+2. Soma swali.
+3. Sema jibu kwa sauti, au liandike kwenye karatasi. Kwa maneno ya lugha
+   nyingine, kuandika ni bora: hapo unaona makosa ya tahajia (/spelling/).
+4. Geuza kadi na ulinganishe.
+
+** Kadi inakwenda wapi?
+
+- *Umejua:* Kadi inasogea *chumba kimoja mbele*. Kutoka chumba 1 kwenda
+  chumba 2, kutoka chumba 2 kwenda chumba 3, na kadhalika. Inaingia daima
+  *nyuma*.
+- *Hukujua:* Kadi inarudi *chumba 1*, kutoka chumba chochote, hata kutoka
+  chumba 5. Hapo pia inaingia nyuma.
+
+#+begin_example
+     umejua       umejua       umejua       umejua       umejua
+  +----------+ +----------+ +----------+ +----------+ +----------+
+  | Chumba 1 |>| Chumba 2 |>| Chumba 3 |>| Chumba 4 |>| Chumba 5 |>
+  +----------+ +----------+ +----------+ +----------+ +----------+
+       ^            |            |            |            |
+       +------------+------------+------------+------------+
+                    hukujua: rudi chumba 1
+
+  umejua kutoka chumba 5: imekwisha!
+#+end_example
+
+** “Umejua” maana yake nini?
+
+Kuwa mkweli kwako mwenyewe. Mkweli tu ndiye anayejifunza kweli.
+
+- Sahihi kabisa, bila kufikiri kwa muda mrefu: *umejua*.
+- Karibu sahihi, herufi moja si sahihi, “lilikuwa kwenye ncha ya ulimi”:
+  *hukujua*.
+- Umebahatisha na ikawa sahihi: *hukujua*.
+
+Si vibaya. Kadi inarudi tu tena.
+
+* Chumba kipi, mara ngapi?
+
+Chumba 1 kila siku. Vyumba vya nyuma vinakuja mara chache zaidi na zaidi.
+
+| Chumba | Lini?                    | Mfano                       |
+|--------+--------------------------+-----------------------------|
+|      1 | kila siku ya kujifunza   | Jumatatu hadi Ijumaa        |
+|      2 | mara mbili kwa wiki      | Jumatatu na Alhamisi        |
+|      3 | mara moja kwa wiki       | Jumatano                    |
+|      4 | kila wiki mbili          | Ijumaa, kila baada ya wiki  |
+|      5 | mara moja kwa mwezi      | Jumamosi ya kwanza ya mwezi |
+
+Kuna kanuni ya pili: *Chumba kikikaribia kujaa, kifanyie mazoezi hata kama
+si siku yake.* Fanya kadi kutoka mbele, mpaka kuna nafasi tena.
+
+Katika vyumba 2 hadi 5 si lazima kumaliza kadi zote kila mara. Anza mbele
+na fanya kadi nyingi kadiri muda wako unavyoruhusu. Mara inayofuata, endelea
+pale ulipoishia.
+
+* Unajifunza kwa muda gani?
+
+- *Dakika 10 hadi 15 kwa siku* zinatosha.
+- Kila siku kidogo ni bora kuliko saa moja mara moja kwa wiki. Ubongo
+  wako unakumbuka vizuri zaidi vitu vinavyorudi mara nyingi kwa muda mfupi.
+- Siku tano za kujifunza kwa wiki ni nzuri. Mwisho wa wiki ni ruhusa
+  kupumzika.
+- Katika dakika 15 unafanya kadi 30 hadi 40 hivi.
+- Wakati mzuri: mara baada ya kazi ya nyumbani. Hapo inakuwa tabia, kama
+  kupiga mswaki.
+
+* Chumba 1 kimejaa: nifanye nini?
+
+Kanuni: *Hakuna kadi mpya mpaka kuna nafasi tena.*
+
+1. Jifunze kadi za chumba 1, mpaka kadi za kutosha zimehamia chumba 2.
+2. Hapo tu andika kadi mpya.
+
+Bora zaidi chumba 1 kisijae kabisa:
+
+- Andika *si zaidi ya kadi mpya 5 hadi 10 kwa siku*.
+- Kwa kawaida chumba 1 kiwe na kadi 20 hadi 30 tu. Nafasi 100 ni za dharura
+  tu.
+- Chumba 1 kikijaa kila mara hata hivyo, umeandika kadi nyingi mno kwa
+  wakati mmoja, au kadi ni ngumu mno. Gawa kadi ngumu katika kadi kadhaa
+  ndogo.
+
+* Baada ya chumba 5?
+
+Ukijua kadi kutoka chumba 5, umeijua *mara tano mfululizo bila kusita*:
+mara moja katika kila chumba. Hongera, kadi hii unaijua sasa!
+
+Kadi *inatoka kwenye sanduku*. Lakini usiitupe:
+
+- Kusanya kadi zilizokwisha kwa mpira (/rubber band/) au katika bahasha.
+  Andika jina la somo juu yake.
+- Kabla ya mtihani au mwisho wa mwaka wa shule, zipitie tena.
+- Ukikuta kadi usiyoijua tena, inarudi chumba 1.
+
+*Ushauri kwa maneno ya Kiingereza:* Ukimaliza “Kiswahili → English”, geuza
+kadi na uirudishe chumba 1, sasa kama “English → Kiswahili”. Andika “R” ndogo
+(/reverse/) pembeni, ili ujue kwamba imeshapita mara moja.
+
+* Ninahitaji masanduku mengi?
+
+Kwa kawaida hapana. *Sanduku moja linatosha* kwa masomo yote.
+
+Hivi unabaki na mpangilio:
+
+- Kama una kadi za rangi: *rangi moja kwa kila somo*. Kwa mfano Kiingereza
+  njano, Hisabati bluu, Biolojia kijani.
+- Au andika jina la somo juu pembeni (tazama juu).
+
+Wakati wa kujifunza chukua kadi kama zinavyokuja, hata zikiwa zimechanganyika.
+Hiyo ni nzuri hata: kichwa chako lazima kibadilishe somo kila mara, na hilo ni
+zoezi.
+
+Sanduku *la pili* linahitajika tu kama
+
+- chumba 1 kinajaa kila mara, ingawa unajifunza kila siku, au
+- unajifunza maneno mengi sana ya lugha moja na unataka kuyatenga.
+
+Anza na sanduku moja. Sanduku la pili linaongezwa baadaye ikihitajika.
+
+* Kujifunza bila sanduku: kadi tupu darasani
+
+Sanduku linabaki nyumbani. Kadi zinakwenda nawe kila mahali.
+
+** Kadi tupu daima pamoja nawe
+
+Weka kadi tupu 10 hadi 20 kwa mpira katika mfuko wako wa kalamu.
+
+Kitu kipya au muhimu kikija darasani, andika kadi mara moja. Dalili nzuri:
+
+- Mwalimu anasema: “Hii ni muhimu” au “Hii itakuja kwenye mtihani”.
+- Linakuja neno jipya, kanuni mpya au fomula (/formula/).
+- Kitu kimezungushiwa mstari ubaoni.
+
+Muda usipotosha, andika *swali* tu upande wa mbele. Jibu liandike nyumbani,
+kutoka daftari au kitabu chako.
+
+Nyumbani kadi mpya zinaingia nyuma katika chumba 1.
+
+** Kujifunza kadi njiani
+
+Chukua kadi chache za chumba 1, kwa mfano kwa safari ya daladala au kwa
+mapumziko.
+
+1. Chukua kadi 10 hadi 20 kutoka mbele ya chumba 1 na uzifunge kwa mpira.
+2. Njiani tengeneza mafungu mawili: *umejua* na *hukujua*.
+3. Funga kila fungu kwa mpira wake, ili zisichanganyike.
+4. Nyumbani zipange: “umejua” nyuma katika chumba 2, “hukujua” nyuma katika
+   chumba 1.
+
+** Mazoezi na mwenzako wa dawati
+
+Badilishaneni kadi na mulizane. Anayeuliza anasoma upande wa mbele na anaangalia
+upande wa nyuma. Anayeulizwa haioni kadi.
+
+* Maswali usiyoyajua jibu lake
+
+Mara nyingine unajua swali, lakini si jibu. Au huna uhakika kama jibu lako ni
+sahihi. Hapo:
+
+1. Andika swali kwenye kadi na uchore *?* kubwa upande wa nyuma.
+2. Kadi za ? *usiziweke* sandukuni. Zikusanye peke yake, kwa mfano mbele ya
+   daftari.
+3. Tafuta jibu. Jibu likiwa limeandikwa tu, kadi inaingia chumba 1.
+
+** Jibu unalipata wapi?
+
+Bora kwa mpangilio huu:
+
+1. *Daftari na kitabu cha kiada.* Mara nyingi liko humo tayari.
+2. *Mwalimu wako.* Uliza baada ya kipindi au kesho yake. Walimu wanafurahi
+   kupata maswali kama haya! Chukua kadi pamoja nawe.
+3. *Masomo ya ziada* (/tuition/), wazazi au kaka na dada wakubwa.
+4. *AI* (akili bandia, kwa mfano programu ya kuzungumza). Soma sehemu
+   inayofuata.
+
+** Ukiuliza AI
+
+AI inaeleza vizuri mara nyingi. Lakini inakosea pia, na hata hapo inasikika
+kuwa na uhakika sana. Kwa hiyo:
+
+- Iambie AI wewe ni nani na lugha gani. Kwa mfano:
+
+  #+begin_quote
+  Mimi ni mwanafunzi wa ufundi. Nieleze kwa Kiswahili, kwa maneno rahisi na
+  kwa sentensi tatu tu: Kwa nini mbao zinaelea juu ya maji?
+  #+end_quote
+
+- Usipoelewa, uliza tena: “Nieleze kwa mfano.”
+- Andika jibu kwenye kadi *kwa maneno yako mwenyewe*. Usinakili tu.
+- Hakiki jibu kwa kitabu chako, au muulize mwalimu kwa ufupi. Weka alama
+  ndogo ya vema kwenye kadi ikishahakikiwa.
+- *Usiiachie* AI kuandika kadi zako zote. Kuandika ni sehemu muhimu ya
+  kujifunza.
+
+* Kanuni muhimu kwa ufupi
+
+1. Kadi mpya zinaingia *nyuma katika chumba 1*.
+2. Chukua kadi daima *kutoka mbele*.
+3. *Umejua:* chumba kimoja mbele. *Hukujua:* rudi chumba 1.
+4. Chumba 1 kila siku, vyumba vingine mara chache.
+5. *Dakika 10 hadi 15 kwa siku*, mara nyingi na kwa muda mfupi.
+6. Chumba 1 kimejaa? *Kwanza jifunza, kisha kadi mpya.*
+7. Umejua kutoka chumba 5? *Imekwisha!* Itoe na uihifadhi.
+8. Sanduku moja kwa masomo yote. Rangi zinasaidia kupanga.
+9. Kadi tupu daima katika mfuko wa kalamu.
+10. Jibu halieleweki? Kadi ya ?, kisha kitabu, mwalimu, masomo ya ziada au AI.
